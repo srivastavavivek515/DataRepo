@@ -481,7 +481,7 @@
             "verificationNote": "",
             "iconKey": "travel_explore",
             "isFeatured": true,
-            "isQuickAccess": false,
+            "isQuickAccess": true,
             "isPopular": true,
             "isRecentlyAdded": false,
             "addedOrder": 8
@@ -845,7 +845,7 @@
             "verificationNote": "Returned HTTP 403 WAF protection during automated check",
             "iconKey": "phonelink_lock",
             "isFeatured": false,
-            "isQuickAccess": false,
+            "isQuickAccess": true,
             "isPopular": true,
             "isRecentlyAdded": true,
             "addedOrder": 14
@@ -1937,7 +1937,7 @@
             "verificationNote": "Redirect loop / SSL check failed during automated live check",
             "iconKey": "directions_car",
             "isFeatured": false,
-            "isQuickAccess": false,
+            "isQuickAccess": true,
             "isPopular": true,
             "isRecentlyAdded": true,
             "addedOrder": 32
