@@ -4573,6 +4573,83 @@
       "isPopular": false,
       "isRecentlyAdded": false,
       "addedOrder": 82
+    },
+    {
+      "id": "passport_services",
+      "categoryId": "identity_citizen",
+      "sortOrder": 10,
+      "titleEn": "Passport Services: Apply, Re-issue & Track",
+      "titleHi": "पासपोर्ट सेवाएं: नया आवेदन, पुनः जारी एवं स्थिति ट्रैक करें",
+      "shortSummaryEn": "Apply for a fresh passport, request passport re-issue or renewal, book a Passport Seva appointment and track your application through the official Passport Seva portal.",
+      "shortSummaryHi": "आधिकारिक पासपोर्ट सेवा पोर्टल के माध्यम से नया पासपोर्ट बनवाएं, पासपोर्ट पुनः जारी या नवीनीकरण के लिए आवेदन करें, अपॉइंटमेंट बुक करें और आवेदन की स्थिति ट्रैक करें।",
+      "officialOverviewEn": "Passport Services are provided by the Ministry of External Affairs, Government of India, through Passport Seva. The official portal supports fresh passport applications, re-issue applications (including eligible renewal cases), appointment booking and application status tracking. The applicable process depends on the applicant's circumstances and the service selected.",
+      "officialOverviewHi": "भारत सरकार के विदेश मंत्रालय द्वारा पासपोर्ट सेवा पोर्टल के माध्यम से पासपोर्ट सेवाएं प्रदान की जाती हैं। आधिकारिक पोर्टल पर नया पासपोर्ट आवेदन, पासपोर्ट पुनः जारी करने का आवेदन (जिसमें पात्र नवीनीकरण के मामले शामिल हैं), अपॉइंटमेंट बुकिंग और आवेदन की स्थिति ट्रैक करने की सुविधा उपलब्ध है। लागू प्रक्रिया आवेदक की स्थिति और चुनी गई सेवा पर निर्भर करती है।",
+      "appGuidanceEn": "Use the official Passport Seva website for registration, form submission, fee payment, appointment booking and tracking. Choose Fresh Passport or Re-issue carefully. A passport renewal is generally handled under Re-issue; select the reason that matches your case. Check the portal's current instructions and document list before visiting the Passport Seva Kendra or Post Office Passport Seva Kendra. This directory entry does not submit applications or book appointments on your behalf.",
+      "appGuidanceHi": "पंजीकरण, फॉर्म जमा करने, शुल्क भुगतान, अपॉइंटमेंट बुक करने और आवेदन ट्रैक करने के लिए आधिकारिक पासपोर्ट सेवा वेबसाइट का उपयोग करें। नया पासपोर्ट या पुनः जारी करने का विकल्प सावधानी से चुनें। पासपोर्ट नवीनीकरण सामान्यतः पुनः जारी (Re-issue) प्रक्रिया के अंतर्गत आता है; अपने मामले के अनुसार सही कारण चुनें। पासपोर्ट सेवा केंद्र या डाकघर पासपोर्ट सेवा केंद्र जाने से पहले पोर्टल पर दिए गए वर्तमान निर्देश और दस्तावेजों की सूची जांचें। यह निर्देशिका आपकी ओर से आवेदन जमा या अपॉइंटमेंट बुक नहीं करती।",
+      "eligibilityEn": "Indian citizens may apply subject to the Passport Rules and the applicable Passport Seva process. A fresh passport is for an eligible applicant who does not already hold the passport being applied for. Re-issue may be applicable for expiry or near-expiry, exhaustion of pages, damage, loss, change or correction of personal particulars, or other reasons accepted by the passport authority. Additional requirements may apply to minors and specific cases. Final eligibility and acceptance are determined by the passport authority.",
+      "eligibilityHi": "भारतीय नागरिक पासपोर्ट नियमों और लागू पासपोर्ट सेवा प्रक्रिया के अधीन आवेदन कर सकते हैं। नया पासपोर्ट उस पात्र आवेदक के लिए है जिसके पास पहले से संबंधित पासपोर्ट नहीं है। पासपोर्ट की अवधि समाप्त होने या समाप्ति के करीब होने, पन्ने समाप्त होने, पासपोर्ट क्षतिग्रस्त या खो जाने, व्यक्तिगत विवरण में बदलाव या सुधार तथा पासपोर्ट प्राधिकरण द्वारा स्वीकार किए गए अन्य कारणों से पुनः जारी (Re-issue) लागू हो सकता है। नाबालिगों और कुछ विशेष मामलों में अतिरिक्त शर्तें लागू हो सकती हैं। अंतिम पात्रता और आवेदन की स्वीकृति पासपोर्ट प्राधिकरण द्वारा तय की जाती है।",
+      "requiredDocumentsEn": [
+        "Proof of present address, as accepted for the selected application category",
+        "Proof of date of birth, where required under the applicable document rules",
+        "Existing passport and its relevant pages for a re-issue application",
+        "Supporting documents for the selected re-issue reason, such as change of particulars, damage or loss, where applicable",
+        "For minors or special categories, the declarations and supporting documents specified by the official portal",
+        "Application Reference Number (ARN) and appointment details for the visit"
+      ],
+      "requiredDocumentsHi": [
+        "चुनी गई आवेदन श्रेणी के अनुसार स्वीकार्य वर्तमान पते का प्रमाण",
+        "लागू दस्तावेज नियमों के अनुसार, जहां आवश्यक हो, जन्मतिथि का प्रमाण",
+        "पुनः जारी करने के आवेदन के लिए मौजूदा पासपोर्ट और उसके संबंधित पृष्ठ",
+        "चुने गए पुनः जारी करने के कारण के समर्थन में दस्तावेज, जैसे विवरण में बदलाव, पासपोर्ट क्षतिग्रस्त या खोने से संबंधित दस्तावेज (जहां लागू हो)",
+        "नाबालिगों या विशेष श्रेणियों के लिए आधिकारिक पोर्टल द्वारा बताए गए घोषणापत्र और सहायक दस्तावेज",
+        "केंद्र पर जाने के लिए आवेदन संदर्भ संख्या (ARN) और अपॉइंटमेंट का विवरण"
+      ],
+      "applicationStepsEn": [
+        "Open the official Passport Seva portal: https://www.passportindia.gov.in/.",
+        "Register or log in to your Passport Seva account.",
+        "Choose Fresh Passport or Re-issue and select the applicable booklet type and service category.",
+        "Complete the online application form carefully and submit it.",
+        "Pay the applicable fee and schedule an appointment at an available Passport Seva Kendra or Post Office Passport Seva Kendra, if required.",
+        "Visit the selected centre with the required original documents and application details.",
+        "Use the portal's Track Application Status service and your ARN to check progress."
+      ],
+      "applicationStepsHi": [
+        "आधिकारिक पासपोर्ट सेवा पोर्टल खोलें: https://www.passportindia.gov.in/।",
+        "अपने पासपोर्ट सेवा खाते में पंजीकरण करें या लॉग इन करें।",
+        "नया पासपोर्ट (Fresh Passport) या पुनः जारी (Re-issue) विकल्प चुनें और लागू बुकलेट प्रकार तथा सेवा श्रेणी चुनें।",
+        "ऑनलाइन आवेदन फॉर्म सावधानीपूर्वक भरें और जमा करें।",
+        "लागू शुल्क का भुगतान करें और आवश्यकता होने पर उपलब्ध पासपोर्ट सेवा केंद्र या डाकघर पासपोर्ट सेवा केंद्र में अपॉइंटमेंट बुक करें।",
+        "आवश्यक मूल दस्तावेजों और आवेदन विवरण के साथ चुने गए केंद्र पर जाएं।",
+        "आवेदन की प्रगति देखने के लिए पोर्टल की Track Application Status सेवा और अपनी ARN का उपयोग करें।"
+      ],
+      "officialUrl": "https://www.passportindia.gov.in/",
+      "departmentNameEn": "Ministry of External Affairs, Government of India (Passport Seva)",
+      "departmentNameHi": "विदेश मंत्रालय, भारत सरकार (पासपोर्ट सेवा)",
+      "lastVerifiedDate": "Pending Individual Review",
+      "keywords": [
+        "passport",
+        "fresh passport",
+        "passport re-issue",
+        "passport renewal",
+        "passport appointment",
+        "passport status",
+        "passport seva",
+        "पासपोर्ट",
+        "नया पासपोर्ट",
+        "पासपोर्ट नवीनीकरण",
+        "पासपोर्ट पुनः जारी",
+        "पासपोर्ट अपॉइंटमेंट",
+        "पासपोर्ट स्थिति"
+      ],
+      "governmentLevel": "CENTRAL",
+      "verificationStatus": "PENDING_VERIFICATION",
+      "verificationNote": "Official Passport Seva portal URL supplied for this entry. The current service workflow, eligibility and case-specific document checklist should be checked on the official portal before publication; requirements can vary by applicant and application category.",
+      "iconKey": "identity_citizen",
+      "isFeatured": true,
+      "isQuickAccess": true,
+      "isPopular": true,
+      "isRecentlyAdded": true,
+      "addedOrder": 83
     }
   ]
 }
