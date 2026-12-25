@@ -84,11 +84,11 @@
       "sortOrder": 13
     },
     {
-  "id": "yojna",
-  "titleEn": "Yojna",
-  "titleHi": "प्रमुख योजनाएं",
-  "sortOrder": 14
-}
+      "id": "yojna",
+      "titleEn": "Yojna",
+      "titleHi": "प्रमुख योजनाएं",
+      "sortOrder": 14
+    }
   ],
   "services": [
     {
@@ -145,61 +145,6 @@
       "isPopular": true,
       "isRecentlyAdded": false,
       "addedOrder": 1
-    },
-    {
-      "id": "national_gov_services_portal",
-      "categoryId": "identity_citizen",
-      "sortOrder": 2,
-      "titleEn": "National Government Services Portal",
-      "titleHi": "राष्ट्रीय सरकारी सेवा पोर्टल",
-      "shortSummaryEn": "Open the official government portal for national government services portal information, applications or status, subject to portal availability and eligibility.",
-      "shortSummaryHi": "राष्ट्रीय सरकारी सेवा पोर्टल से संबंधित आधिकारिक जानकारी, आवेदन या स्थिति देखने के लिए सरकारी पोर्टल खोलें।",
-      "officialOverviewEn": "National Government Services Portal. Official department/portal: National Informatics Centre (NIC). This directory entry links to the public portal; the exact service, availability and eligibility may vary by state and applicant.",
-      "officialOverviewHi": "राष्ट्रीय सरकारी सेवा पोर्टल। संबंधित विभाग/पोर्टल: National Informatics Centre (NIC)। यह प्रविष्टि आधिकारिक सार्वजनिक पोर्टल का लिंक देती है; वास्तविक सेवा, उपलब्धता और पात्रता राज्य तथा आवेदक के अनुसार बदल सकती है।",
-      "appGuidanceEn": "This is a portal link, not a guarantee that every sub-service is available online. Verify the page title, department and domain before entering personal information.",
-      "appGuidanceHi": "यह पोर्टल लिंक है; इससे हर उप-सेवा के ऑनलाइन उपलब्ध होने की गारंटी नहीं मिलती। व्यक्तिगत जानकारी देने से पहले पेज, विभाग और डोमेन की पुष्टि करें।",
-      "eligibilityEn": "Eligibility is determined by the responsible government department and the current scheme/service guidelines.",
-      "eligibilityHi": "पात्रता संबंधित सरकारी विभाग तथा सेवा/योजना के वर्तमान दिशानिर्देशों के अनुसार निर्धारित होती है।",
-      "requiredDocumentsEn": [
-        "Service-specific details and reference number, if applicable",
-        "Registered mobile number or email for OTP, where required",
-        "Required supporting documents as specified by the official portal"
-      ],
-      "requiredDocumentsHi": [
-        "सेवा से संबंधित विवरण एवं आवेदन/संदर्भ संख्या (यदि लागू हो)",
-        "जहां आवश्यक हो, ओटीपी हेतु पंजीकृत मोबाइल नंबर या ईमेल",
-        "आधिकारिक पोर्टल पर बताए गए आवश्यक सहायक दस्तावेज"
-      ],
-      "applicationStepsEn": [
-        "Tap 'Open Official Website' to open https://services.india.gov.in/.",
-        "Read the official instructions, eligibility conditions, fees and privacy notice.",
-        "Complete the requested action directly on the official government portal.",
-        "Save the acknowledgement or reference number for future tracking."
-      ],
-      "applicationStepsHi": [
-        "आधिकारिक पोर्टल https://services.india.gov.in/ खोलने के लिए 'आधिकारिक वेबसाइट खोलें' पर टैप करें।",
-        "आधिकारिक निर्देश, पात्रता, शुल्क और गोपनीयता सूचना पढ़ें।",
-        "आवश्यक प्रक्रिया सीधे सरकारी पोर्टल पर पूरी करें।",
-        "भविष्य में स्थिति देखने के लिए पावती या संदर्भ संख्या सुरक्षित रखें।"
-      ],
-      "officialUrl": "https://services.india.gov.in/",
-      "departmentNameEn": "National Informatics Centre (NIC)",
-      "departmentNameHi": "National Informatics Centre (NIC)",
-      "lastVerifiedDate": "Pending Individual Review",
-      "keywords": [
-        "government services",
-        "citizen services",
-        "नागरिक सेवाएं"
-      ],
-      "governmentLevel": "CENTRAL_STATE",
-      "verificationStatus": "PENDING_VERIFICATION",
-      "verificationNote": "Official portal URL identified, but this exact service path and live availability have not been individually tested. Recheck before publishing.",
-      "iconKey": "identity_citizen",
-      "isFeatured": true,
-      "isQuickAccess": true,
-      "isPopular": true,
-      "isRecentlyAdded": false,
-      "addedOrder": 2
     },
     {
       "id": "aadhaar_services",
@@ -750,115 +695,6 @@
       "addedOrder": 12
     },
     {
-      "id": "income_certificate",
-      "categoryId": "certificates_registration",
-      "sortOrder": 13,
-      "titleEn": "Income Certificate",
-      "titleHi": "आय प्रमाण-पत्र",
-      "shortSummaryEn": "Open the official government portal for income certificate information, applications or status, subject to portal availability and eligibility.",
-      "shortSummaryHi": "आय प्रमाण-पत्र से संबंधित आधिकारिक जानकारी, आवेदन या स्थिति देखने के लिए सरकारी पोर्टल खोलें।",
-      "officialOverviewEn": "Income Certificate. Official department/portal: Respective State/UT e-District or Revenue Department. This directory entry links to the public portal; the exact service, availability and eligibility may vary by state and applicant.",
-      "officialOverviewHi": "आय प्रमाण-पत्र। संबंधित विभाग/पोर्टल: Respective State/UT e-District or Revenue Department। यह प्रविष्टि आधिकारिक सार्वजनिक पोर्टल का लिंक देती है; वास्तविक सेवा, उपलब्धता और पात्रता राज्य तथा आवेदक के अनुसार बदल सकती है।",
-      "appGuidanceEn": "State-dependent destination. Select the correct State/UT and verify the department link before submitting information.",
-      "appGuidanceHi": "यह राज्य-विशिष्ट सेवा है। जानकारी जमा करने से पहले सही राज्य/केंद्रशासित प्रदेश और विभागीय लिंक की पुष्टि करें।",
-      "eligibilityEn": "Eligibility is determined by the responsible government department and the current scheme/service guidelines.",
-      "eligibilityHi": "पात्रता संबंधित सरकारी विभाग तथा सेवा/योजना के वर्तमान दिशानिर्देशों के अनुसार निर्धारित होती है।",
-      "requiredDocumentsEn": [
-        "Service-specific details and reference number, if applicable",
-        "Registered mobile number or email for OTP, where required",
-        "Required supporting documents as specified by the official portal"
-      ],
-      "requiredDocumentsHi": [
-        "सेवा से संबंधित विवरण एवं आवेदन/संदर्भ संख्या (यदि लागू हो)",
-        "जहां आवश्यक हो, ओटीपी हेतु पंजीकृत मोबाइल नंबर या ईमेल",
-        "आधिकारिक पोर्टल पर बताए गए आवश्यक सहायक दस्तावेज"
-      ],
-      "applicationStepsEn": [
-        "Tap 'Open Official Website' to open https://services.india.gov.in/.",
-        "Read the official instructions, eligibility conditions, fees and privacy notice.",
-        "Complete the requested action directly on the official government portal.",
-        "Save the acknowledgement or reference number for future tracking."
-      ],
-      "applicationStepsHi": [
-        "आधिकारिक पोर्टल https://services.india.gov.in/ खोलने के लिए 'आधिकारिक वेबसाइट खोलें' पर टैप करें।",
-        "आधिकारिक निर्देश, पात्रता, शुल्क और गोपनीयता सूचना पढ़ें।",
-        "आवश्यक प्रक्रिया सीधे सरकारी पोर्टल पर पूरी करें।",
-        "भविष्य में स्थिति देखने के लिए पावती या संदर्भ संख्या सुरक्षित रखें।"
-      ],
-      "officialUrl": "https://services.india.gov.in/",
-      "departmentNameEn": "Respective State/UT e-District or Revenue Department",
-      "departmentNameHi": "Respective State/UT e-District or Revenue Department",
-      "lastVerifiedDate": "Pending Individual Review",
-      "keywords": [
-        "income certificate",
-        "आय प्रमाण पत्र"
-      ],
-      "governmentLevel": "STATE",
-      "verificationStatus": "PENDING_VERIFICATION",
-      "verificationNote": "Official portal URL identified, but this exact service path and live availability have not been individually tested. Recheck before publishing.",
-      "iconKey": "certificates_registration",
-      "isFeatured": false,
-      "isQuickAccess": false,
-      "isPopular": true,
-      "isRecentlyAdded": false,
-      "addedOrder": 13
-    },
-    {
-      "id": "residence_domicile_certificate",
-      "categoryId": "certificates_registration",
-      "sortOrder": 14,
-      "titleEn": "Residence / Domicile Certificate",
-      "titleHi": "निवास प्रमाण-पत्र",
-      "shortSummaryEn": "Open the official government portal for residence / domicile certificate information, applications or status, subject to portal availability and eligibility.",
-      "shortSummaryHi": "निवास प्रमाण-पत्र से संबंधित आधिकारिक जानकारी, आवेदन या स्थिति देखने के लिए सरकारी पोर्टल खोलें।",
-      "officialOverviewEn": "Residence / Domicile Certificate. Official department/portal: Respective State/UT e-District or Revenue Department. This directory entry links to the public portal; the exact service, availability and eligibility may vary by state and applicant.",
-      "officialOverviewHi": "निवास प्रमाण-पत्र। संबंधित विभाग/पोर्टल: Respective State/UT e-District or Revenue Department। यह प्रविष्टि आधिकारिक सार्वजनिक पोर्टल का लिंक देती है; वास्तविक सेवा, उपलब्धता और पात्रता राज्य तथा आवेदक के अनुसार बदल सकती है।",
-      "appGuidanceEn": "State-dependent destination. Select the correct State/UT and verify the department link before submitting information.",
-      "appGuidanceHi": "यह राज्य-विशिष्ट सेवा है। जानकारी जमा करने से पहले सही राज्य/केंद्रशासित प्रदेश और विभागीय लिंक की पुष्टि करें।",
-      "eligibilityEn": "Eligibility is determined by the responsible government department and the current scheme/service guidelines.",
-      "eligibilityHi": "पात्रता संबंधित सरकारी विभाग तथा सेवा/योजना के वर्तमान दिशानिर्देशों के अनुसार निर्धारित होती है।",
-      "requiredDocumentsEn": [
-        "Service-specific details and reference number, if applicable",
-        "Registered mobile number or email for OTP, where required",
-        "Required supporting documents as specified by the official portal"
-      ],
-      "requiredDocumentsHi": [
-        "सेवा से संबंधित विवरण एवं आवेदन/संदर्भ संख्या (यदि लागू हो)",
-        "जहां आवश्यक हो, ओटीपी हेतु पंजीकृत मोबाइल नंबर या ईमेल",
-        "आधिकारिक पोर्टल पर बताए गए आवश्यक सहायक दस्तावेज"
-      ],
-      "applicationStepsEn": [
-        "Tap 'Open Official Website' to open https://services.india.gov.in/.",
-        "Read the official instructions, eligibility conditions, fees and privacy notice.",
-        "Complete the requested action directly on the official government portal.",
-        "Save the acknowledgement or reference number for future tracking."
-      ],
-      "applicationStepsHi": [
-        "आधिकारिक पोर्टल https://services.india.gov.in/ खोलने के लिए 'आधिकारिक वेबसाइट खोलें' पर टैप करें।",
-        "आधिकारिक निर्देश, पात्रता, शुल्क और गोपनीयता सूचना पढ़ें।",
-        "आवश्यक प्रक्रिया सीधे सरकारी पोर्टल पर पूरी करें।",
-        "भविष्य में स्थिति देखने के लिए पावती या संदर्भ संख्या सुरक्षित रखें।"
-      ],
-      "officialUrl": "https://services.india.gov.in/",
-      "departmentNameEn": "Respective State/UT e-District or Revenue Department",
-      "departmentNameHi": "Respective State/UT e-District or Revenue Department",
-      "lastVerifiedDate": "Pending Individual Review",
-      "keywords": [
-        "domicile",
-        "residence certificate",
-        "निवास प्रमाण पत्र"
-      ],
-      "governmentLevel": "STATE",
-      "verificationStatus": "PENDING_VERIFICATION",
-      "verificationNote": "Official portal URL identified, but this exact service path and live availability have not been individually tested. Recheck before publishing.",
-      "iconKey": "certificates_registration",
-      "isFeatured": false,
-      "isQuickAccess": false,
-      "isPopular": true,
-      "isRecentlyAdded": false,
-      "addedOrder": 14
-    },
-    {
       "id": "disability_udid",
       "categoryId": "certificates_registration",
       "sortOrder": 15,
@@ -1352,60 +1188,6 @@
       "isPopular": false,
       "isRecentlyAdded": false,
       "addedOrder": 23
-    },
-    {
-      "id": "labour_card",
-      "categoryId": "welfare_schemes",
-      "sortOrder": 24,
-      "titleEn": "State Labour Card Services",
-      "titleHi": "राज्य श्रम कार्ड सेवाएं",
-      "shortSummaryEn": "Open the official government portal for state labour card services information, applications or status, subject to portal availability and eligibility.",
-      "shortSummaryHi": "राज्य श्रम कार्ड सेवाएं से संबंधित आधिकारिक जानकारी, आवेदन या स्थिति देखने के लिए सरकारी पोर्टल खोलें।",
-      "officialOverviewEn": "State Labour Card Services. Official department/portal: Respective State Labour Department. This directory entry links to the public portal; the exact service, availability and eligibility may vary by state and applicant.",
-      "officialOverviewHi": "राज्य श्रम कार्ड सेवाएं। संबंधित विभाग/पोर्टल: Respective State Labour Department। यह प्रविष्टि आधिकारिक सार्वजनिक पोर्टल का लिंक देती है; वास्तविक सेवा, उपलब्धता और पात्रता राज्य तथा आवेदक के अनुसार बदल सकती है।",
-      "appGuidanceEn": "State-dependent destination. Select the correct State/UT and verify the department link before submitting information.",
-      "appGuidanceHi": "यह राज्य-विशिष्ट सेवा है। जानकारी जमा करने से पहले सही राज्य/केंद्रशासित प्रदेश और विभागीय लिंक की पुष्टि करें।",
-      "eligibilityEn": "Eligibility is determined by the responsible government department and the current scheme/service guidelines.",
-      "eligibilityHi": "पात्रता संबंधित सरकारी विभाग तथा सेवा/योजना के वर्तमान दिशानिर्देशों के अनुसार निर्धारित होती है।",
-      "requiredDocumentsEn": [
-        "Service-specific details and reference number, if applicable",
-        "Registered mobile number or email for OTP, where required",
-        "Required supporting documents as specified by the official portal"
-      ],
-      "requiredDocumentsHi": [
-        "सेवा से संबंधित विवरण एवं आवेदन/संदर्भ संख्या (यदि लागू हो)",
-        "जहां आवश्यक हो, ओटीपी हेतु पंजीकृत मोबाइल नंबर या ईमेल",
-        "आधिकारिक पोर्टल पर बताए गए आवश्यक सहायक दस्तावेज"
-      ],
-      "applicationStepsEn": [
-        "Tap 'Open Official Website' to open https://services.india.gov.in/.",
-        "Read the official instructions, eligibility conditions, fees and privacy notice.",
-        "Complete the requested action directly on the official government portal.",
-        "Save the acknowledgement or reference number for future tracking."
-      ],
-      "applicationStepsHi": [
-        "आधिकारिक पोर्टल https://services.india.gov.in/ खोलने के लिए 'आधिकारिक वेबसाइट खोलें' पर टैप करें।",
-        "आधिकारिक निर्देश, पात्रता, शुल्क और गोपनीयता सूचना पढ़ें।",
-        "आवश्यक प्रक्रिया सीधे सरकारी पोर्टल पर पूरी करें।",
-        "भविष्य में स्थिति देखने के लिए पावती या संदर्भ संख्या सुरक्षित रखें।"
-      ],
-      "officialUrl": "https://services.india.gov.in/",
-      "departmentNameEn": "Respective State Labour Department",
-      "departmentNameHi": "Respective State Labour Department",
-      "lastVerifiedDate": "Pending Individual Review",
-      "keywords": [
-        "labour card",
-        "श्रम कार्ड"
-      ],
-      "governmentLevel": "STATE",
-      "verificationStatus": "PENDING_VERIFICATION",
-      "verificationNote": "Official portal URL identified, but this exact service path and live availability have not been individually tested. Recheck before publishing.",
-      "iconKey": "welfare_schemes",
-      "isFeatured": false,
-      "isQuickAccess": false,
-      "isPopular": false,
-      "isRecentlyAdded": false,
-      "addedOrder": 24
     },
     {
       "id": "free_electricity_scheme",
@@ -2977,7 +2759,7 @@
         "आवश्यक प्रक्रिया सीधे सरकारी पोर्टल पर पूरी करें।",
         "भविष्य में स्थिति देखने के लिए पावती या संदर्भ संख्या सुरक्षित रखें।"
       ],
-      "officialUrl": "https://base.npci.org.in/",
+      "officialUrl": "https://npci.org.in/",
       "departmentNameEn": "National Payments Corporation of India",
       "departmentNameHi": "National Payments Corporation of India",
       "lastVerifiedDate": "Pending Individual Review",
@@ -4128,7 +3910,7 @@
         "आवश्यक प्रक्रिया सीधे सरकारी पोर्टल पर पूरी करें।",
         "भविष्य में स्थिति देखने के लिए पावती या संदर्भ संख्या सुरक्षित रखें।"
       ],
-      "officialUrl": "https://nsap.nic.in/",
+      "officialUrl": "https://pension.socialjusticehry.gov.in/Ben_Inf/",
       "departmentNameEn": "Ministry of Rural Development / State Social Welfare Department",
       "departmentNameHi": "Ministry of Rural Development / State Social Welfare Department",
       "lastVerifiedDate": "Pending Individual Review",
@@ -4362,60 +4144,6 @@
       "isPopular": false,
       "isRecentlyAdded": false,
       "addedOrder": 78
-    },
-    {
-      "id": "family_id",
-      "categoryId": "general_tools",
-      "sortOrder": 79,
-      "titleEn": "Family ID Services",
-      "titleHi": "फैमिली आईडी सेवाएं",
-      "shortSummaryEn": "Open the official government portal for family id services information, applications or status, subject to portal availability and eligibility.",
-      "shortSummaryHi": "फैमिली आईडी सेवाएं से संबंधित आधिकारिक जानकारी, आवेदन या स्थिति देखने के लिए सरकारी पोर्टल खोलें।",
-      "officialOverviewEn": "Family ID Services. Official department/portal: Respective State Government. This directory entry links to the public portal; the exact service, availability and eligibility may vary by state and applicant.",
-      "officialOverviewHi": "फैमिली आईडी सेवाएं। संबंधित विभाग/पोर्टल: Respective State Government। यह प्रविष्टि आधिकारिक सार्वजनिक पोर्टल का लिंक देती है; वास्तविक सेवा, उपलब्धता और पात्रता राज्य तथा आवेदक के अनुसार बदल सकती है।",
-      "appGuidanceEn": "State-dependent destination. Select the correct State/UT and verify the department link before submitting information.",
-      "appGuidanceHi": "यह राज्य-विशिष्ट सेवा है। जानकारी जमा करने से पहले सही राज्य/केंद्रशासित प्रदेश और विभागीय लिंक की पुष्टि करें।",
-      "eligibilityEn": "Eligibility is determined by the responsible government department and the current scheme/service guidelines.",
-      "eligibilityHi": "पात्रता संबंधित सरकारी विभाग तथा सेवा/योजना के वर्तमान दिशानिर्देशों के अनुसार निर्धारित होती है।",
-      "requiredDocumentsEn": [
-        "Service-specific details and reference number, if applicable",
-        "Registered mobile number or email for OTP, where required",
-        "Required supporting documents as specified by the official portal"
-      ],
-      "requiredDocumentsHi": [
-        "सेवा से संबंधित विवरण एवं आवेदन/संदर्भ संख्या (यदि लागू हो)",
-        "जहां आवश्यक हो, ओटीपी हेतु पंजीकृत मोबाइल नंबर या ईमेल",
-        "आधिकारिक पोर्टल पर बताए गए आवश्यक सहायक दस्तावेज"
-      ],
-      "applicationStepsEn": [
-        "Tap 'Open Official Website' to open https://services.india.gov.in/.",
-        "Read the official instructions, eligibility conditions, fees and privacy notice.",
-        "Complete the requested action directly on the official government portal.",
-        "Save the acknowledgement or reference number for future tracking."
-      ],
-      "applicationStepsHi": [
-        "आधिकारिक पोर्टल https://services.india.gov.in/ खोलने के लिए 'आधिकारिक वेबसाइट खोलें' पर टैप करें।",
-        "आधिकारिक निर्देश, पात्रता, शुल्क और गोपनीयता सूचना पढ़ें।",
-        "आवश्यक प्रक्रिया सीधे सरकारी पोर्टल पर पूरी करें।",
-        "भविष्य में स्थिति देखने के लिए पावती या संदर्भ संख्या सुरक्षित रखें।"
-      ],
-      "officialUrl": "https://services.india.gov.in/",
-      "departmentNameEn": "Respective State Government",
-      "departmentNameHi": "Respective State Government",
-      "lastVerifiedDate": "Pending Individual Review",
-      "keywords": [
-        "family id",
-        "परिवार पहचान पत्र"
-      ],
-      "governmentLevel": "STATE",
-      "verificationStatus": "PENDING_VERIFICATION",
-      "verificationNote": "Official portal URL identified, but this exact service path and live availability have not been individually tested. Recheck before publishing.",
-      "iconKey": "general_tools",
-      "isFeatured": false,
-      "isQuickAccess": false,
-      "isPopular": false,
-      "isRecentlyAdded": false,
-      "addedOrder": 79
     },
     {
       "id": "samagra_id",
@@ -4658,703 +4386,703 @@
       "addedOrder": 83
     },
     {
-  "id": "pm_awas_yojana_2",
-  "categoryId": "yojna",
-  "sortOrder": 76,
-  "titleEn": "PM Awas Yojana 2.0 (PMAY-U 2.0)",
-  "titleHi": "पीएम आवास योजना 2.0: 3 करोड़ नए पक्के मकान, ऑनलाइन आवेदन व पात्रता",
-  "shortSummaryEn": "Official PMAY-U 2.0 portal for housing applications, eligibility check, and beneficiary status.",
-  "shortSummaryHi": "पीएम आवास योजना 2.0 के अंतर्गत ऑनलाइन आवेदन, पात्रता जांच और नई लाभार्थी सूची के लिए आधिकारिक पोर्टल खोलें।",
-  "officialOverviewEn": "Pradhan Mantri Awas Yojana Urban 2.0. Official department/portal: Ministry of Housing and Urban Affairs (MoHUA). Covers EWS, LIG, and MIG families.",
-  "officialOverviewHi": "प्रधानमंत्री आवास योजना (शहरी) 2.0। संबंधित विभाग: आवासन और शहरी कार्य मंत्रालय (MoHUA)।",
-  "appGuidanceEn": "Verify the page title and domain before entering personal information.",
-  "appGuidanceHi": "व्यक्तिगत जानकारी देने से पहले पेज, विभाग और आधिकारिक डोमेन की पुष्टि करें।",
-  "eligibilityEn": "EWS/LIG/MIG households without a pucca house meeting current PMAY-U 2.0 guidelines.",
-  "eligibilityHi": "वर्तमान पीएमएवाई-यू 2.0 दिशानिर्देशों के अनुसार पात्र EWS/LIG/MIG परिवार।",
-  "requiredDocumentsEn": [
-    "Income proof and identity details",
-    "Registered mobile number for OTP",
-    "Supporting documents as specified by the portal"
-  ],
-  "requiredDocumentsHi": [
-    "आय प्रमाण एवं पहचान विवरण",
-    "ओटीपी हेतु पंजीकृत मोबाइल नंबर",
-    "पोर्टल पर बताए गए अन्य सहायक दस्तावेज"
-  ],
-  "applicationStepsEn": [
-    "Tap 'Open Official Website' to open https://pmaymis.gov.in/.",
-    "Read instructions, check eligibility, and complete the application on the official portal.",
-    "Save the acknowledgement number for future tracking."
-  ],
-  "applicationStepsHi": [
-    "आधिकारिक पोर्टल https://pmaymis.gov.in/ खोलें।",
-    "निर्देश पढ़ें, पात्रता जांचें और आवेदन प्रक्रिया पूरी करें।",
-    "भविष्य की स्थिति जांचने के लिए आवेदन संख्या सुरक्षित रखें।"
-  ],
-  "officialUrl": "https://pmaymis.gov.in/",
-  "departmentNameEn": "Ministry of Housing and Urban Affairs (MoHUA)",
-  "departmentNameHi": "आवासन और शहरी कार्य मंत्रालय (MoHUA)",
-  "lastVerifiedDate": "2026-12-25",
-  "keywords": [
-    "pmay 2.0",
-    "pm awas yojana",
-    "आवास योजना"
-  ],
-  "governmentLevel": "CENTRAL_STATE",
-  "verificationStatus": "VERIFIED",
-  "verificationNote": "Official portal URL verified.",
-  "iconKey": "yojna",
-  "isFeatured": true,
-  "isQuickAccess": true,
-  "isPopular": true,
-  "isRecentlyAdded": true,
-  "addedOrder": 76
-},
-{
-  "id": "ladli_behna_yojana_2026",
-  "categoryId": "yojna",
-  "sortOrder": 77,
-  "titleEn": "Ladli Behna Yojana (29th Installment)",
-  "titleHi": "लाड़ली बहना योजना: 29वीं किस्त 1250 रुपये, डीबीटी स्टेटस व नई सूची",
-  "shortSummaryEn": "Official Madhya Pradesh Ladli Behna Yojana portal for DBT status, final list, and guidelines.",
-  "shortSummaryHi": "लाड़ली बहना योजना की 29वीं किस्त (₹1250), डीबीटी स्टेटस और अंतिम सूची देखने के लिए आधिकारिक पोर्टल खोलें।",
-  "officialOverviewEn": "Mukhyamantri Ladli Behna Yojana, Government of Madhya Pradesh. Monthly financial assistance transferred via DBT.",
-  "officialOverviewHi": "मुख्यमंत्री लाड़ली बहना योजना, मध्य प्रदेश सरकार। पात्र महिलाओं को मासिक आर्थिक सहायता।",
-  "appGuidanceEn": "State-specific scheme for Madhya Pradesh.",
-  "appGuidanceHi": "यह मध्य प्रदेश राज्य की योजना है।",
-  "eligibilityEn": "Eligible women residents of Madhya Pradesh as per scheme guidelines.",
-  "eligibilityHi": "योजना दिशानिर्देशों के अनुसार मध्य प्रदेश की पात्र निवासी महिलाएं।",
-  "requiredDocumentsEn": [
-    "Samagra Family/Member ID",
-    "Bank account with DBT enabled",
-    "Mobile number"
-  ],
-  "requiredDocumentsHi": [
-    "समग्र परिवार/सदस्य आईडी",
-    "डीबीटी सक्रिय बैंक खाता",
-    "मोबाइल नंबर"
-  ],
-  "applicationStepsEn": [
-    "Tap 'Open Official Website' to open https://cmladlibahna.mp.gov.in/.",
-    "Check final list, payment status, or official announcements on the portal."
-  ],
-  "applicationStepsHi": [
-    "आधिकारिक पोर्टल https://cmladlibahna.mp.gov.in/ खोलें।",
-    "पोर्टल पर अंतिम सूची, भुगतान स्थिति या आधिकारिक घोषणाएं देखें।"
-  ],
-  "officialUrl": "https://cmladlibahna.mp.gov.in/",
-  "departmentNameEn": "Government of Madhya Pradesh",
-  "departmentNameHi": "मध्य प्रदेश सरकार",
-  "lastVerifiedDate": "2026-12-25",
-  "keywords": [
-    "ladli behna",
-    "29th kist",
-    "लाड़ली बहना"
-  ],
-  "governmentLevel": "STATE",
-  "verificationStatus": "VERIFIED",
-  "verificationNote": "Official portal URL verified.",
-  "iconKey": "yojna",
-  "isFeatured": true,
-  "isQuickAccess": false,
-  "isPopular": true,
-  "isRecentlyAdded": true,
-  "addedOrder": 77
-},
-{
-  "id": "pm_surya_ghar_muft_bijli",
-  "categoryId": "yojna",
-  "sortOrder": 78,
-  "titleEn": "PM Surya Ghar Muft Bijli Yojana",
-  "titleHi": "पीएम सूर्य घर मुफ्त बिजली योजना: 300 यूनिट फ्री बिजली व ₹78,000 सब्सिडी",
-  "shortSummaryEn": "National Portal for Rooftop Solar under PM Surya Ghar Muft Bijli Yojana.",
-  "shortSummaryHi": "300 यूनिट मुफ्त बिजली और ₹78,000 तक की सब्सिडी के लिए आधिकारिक रूफटॉप सोलर पोर्टल खोलें।",
-  "officialOverviewEn": "PM Surya Ghar Muft Bijli Yojana by Ministry of New and Renewable Energy (MNRE). Provides subsidy up to ₹78,000 for residential rooftop solar.",
-  "officialOverviewHi": "नवीन और नवीकरणीय ऊर्जा मंत्रालय (MNRE) की पीएम सूर्य घर मुफ्त बिजली योजना।",
-  "appGuidanceEn": "Verify your DISCOM and consumer number before submitting.",
-  "appGuidanceHi": "आवेदन से पहले अपनी डिस्कॉम और उपभोक्ता संख्या की पुष्टि करें।",
-  "eligibilityEn": "Residential households with a valid electricity connection as per MNRE guidelines.",
-  "eligibilityHi": "एमएनआरई दिशानिर्देशों के अनुसार वैध बिजली कनेक्शन वाले आवासीय परिवार।",
-  "requiredDocumentsEn": [
-    "Electricity bill/consumer number",
-    "Mobile number & Email for OTP",
-    "Bank details for subsidy"
-  ],
-  "requiredDocumentsHi": [
-    "बिजली बिल/उपभोक्ता संख्या",
-    "ओटीपी हेतु मोबाइल नंबर व ईमेल",
-    "सब्सिडी हेतु बैंक विवरण"
-  ],
-  "applicationStepsEn": [
-    "Tap 'Open Official Website' to open https://pmsuryaghar.gov.in/.",
-    "Select Consumer Login, verify mobile via OTP, and apply for Rooftop Solar."
-  ],
-  "applicationStepsHi": [
-    "आधिकारिक पोर्टल https://pmsuryaghar.gov.in/ खोलें।",
-    "कंज्यूमर लॉगिन चुनें, ओटीपी से सत्यापन करें और रूफटॉप सोलर के लिए आवेदन करें।"
-  ],
-  "officialUrl": "https://pmsuryaghar.gov.in/",
-  "departmentNameEn": "Ministry of New and Renewable Energy (MNRE)",
-  "departmentNameHi": "नवीन और नवीकरणीय ऊर्जा मंत्रालय (MNRE)",
-  "lastVerifiedDate": "2026-12-25",
-  "keywords": [
-    "pm surya ghar",
-    "rooftop solar",
-    "मुफ्त बिजली"
-  ],
-  "governmentLevel": "CENTRAL",
-  "verificationStatus": "VERIFIED",
-  "verificationNote": "Official portal URL verified.",
-  "iconKey": "yojna",
-  "isFeatured": true,
-  "isQuickAccess": true,
-  "isPopular": true,
-  "isRecentlyAdded": true,
-  "addedOrder": 78
-},
-{
-  "id": "pm_bhavya_yojana",
-  "categoryId": "yojna",
-  "sortOrder": 79,
-  "titleEn": "PM BHAVYA Yojana (Bharat Audyogik Vikas Yojana)",
-  "titleHi": "पीएम भव्य योजना: 100 नए स्मार्ट औद्योगिक पार्क योजना",
-  "shortSummaryEn": "DPIIT official portal page for Bharat Audyogik Vikas Yojana (BHAVYA).",
-  "shortSummaryHi": "भारत औद्योगिक विकास योजना (BHAVYA) के लिए DPIIT का आधिकारिक पोर्टल खोलें।",
-  "officialOverviewEn": "Bharat Audyogik Vikas Yojana (BHAVYA) by DPIIT aims to develop 100 new plug-and-play industrial parks across India.",
-  "officialOverviewHi": "DPIIT की भारत औद्योगिक विकास योजना (BHAVYA) का उद्देश्य देश में 100 नए प्लग-एंड-प्ले औद्योगिक पार्क विकसित करना है।",
-  "appGuidanceEn": "Refer to the latest operational guidelines on the DPIIT portal.",
-  "appGuidanceHi": "नवीनतम दिशानिर्देशों के लिए DPIIT पोर्टल देखें।",
-  "eligibilityEn": "As per DPIIT BHAVYA scheme operational guidelines.",
-  "eligibilityHi": "DPIIT भव्य योजना के परिचालन दिशानिर्देशों के अनुसार।",
-  "requiredDocumentsEn": [
-    "Proposal and entity documents as specified in DPIIT guidelines"
-  ],
-  "requiredDocumentsHi": [
-    "DPIIT दिशानिर्देशों में बताए गए प्रस्ताव व संस्थागत दस्तावेज"
-  ],
-  "applicationStepsEn": [
-    "Tap 'Open Official Website' to open the DPIIT BHAVYA page.",
-    "Review notifications and operational guidelines."
-  ],
-  "applicationStepsHi": [
-    "DPIIT भव्य योजना का आधिकारिक पेज खोलें।",
-    "अधिसूचनाएं और परिचालन दिशानिर्देश पढ़ें।"
-  ],
-  "officialUrl": "https://www.dpiit.gov.in/offerings/schemes-and-services/details/bharat-audyogik-vikas-yojna-bhavya-zETMwATMtQWa",
-  "departmentNameEn": "Department for Promotion of Industry and Internal Trade (DPIIT)",
-  "departmentNameHi": "उद्योग और आंतरिक व्यापार संवर्धन विभाग (DPIIT)",
-  "lastVerifiedDate": "2026-12-25",
-  "keywords": [
-    "pm bhavya",
-    "industrial park",
-    "भव्य योजना"
-  ],
-  "governmentLevel": "CENTRAL",
-  "verificationStatus": "VERIFIED",
-  "verificationNote": "Official portal URL verified.",
-  "iconKey": "yojna",
-  "isFeatured": false,
-  "isQuickAccess": false,
-  "isPopular": false,
-  "isRecentlyAdded": true,
-  "addedOrder": 79
-},
-{
-  "id": "sme_growth_fund_scheme",
-  "categoryId": "yojna",
-  "sortOrder": 80,
-  "titleEn": "SME Growth Fund Scheme",
-  "titleHi": "एसएमई विकास कोष योजना (₹10,000 करोड़)",
-  "shortSummaryEn": "Official Ministry of MSME portal for SME Growth Fund and MSME support schemes.",
-  "shortSummaryHi": "₹10,000 करोड़ के एमएसएमई विकास कोष और योजनाओं की जानकारी के लिए आधिकारिक MSME पोर्टल खोलें।",
-  "officialOverviewEn": "SME Growth Fund (SGF) approved with ₹10,000 crore commitment to provide equity capital to high-potential SMEs.",
-  "officialOverviewHi": "उच्च क्षमता वाले एसएमई को इक्विटी पूंजी प्रदान करने के लिए ₹10,000 करोड़ का एसएमई ग्रोथ फंड।",
-  "appGuidanceEn": "Beware of fake sites; use official gov.in portals.",
-  "appGuidanceHi": "फर्जी वेबसाइटों से बचें; केवल आधिकारिक gov.in पोर्टल का उपयोग करें।",
-  "eligibilityEn": "Eligible MSMEs/SMEs as per current government classification and fund guidelines.",
-  "eligibilityHi": "वर्तमान सरकारी वर्गीकरण और फंड दिशानिर्देशों के अनुसार पात्र MSME/SME।",
-  "requiredDocumentsEn": [
-    "Udyam Registration & business financial records"
-  ],
-  "requiredDocumentsHi": [
-    "उद्यम पंजीकरण एवं व्यवसाय के वित्तीय दस्तावेज"
-  ],
-  "applicationStepsEn": [
-    "Tap 'Open Official Website' to open https://msme.gov.in/.",
-    "Review scheme announcements and official funding details."
-  ],
-  "applicationStepsHi": [
-    "आधिकारिक पोर्टल https://msme.gov.in/ खोलें।",
-    "योजना से जुड़ी घोषणाएं और फंडिंग विवरण देखें।"
-  ],
-  "officialUrl": "https://msme.gov.in/",
-  "departmentNameEn": "Ministry of Micro, Small & Medium Enterprises (MSME)",
-  "departmentNameHi": "सूक्ष्म, लघु और मध्यम उद्यम मंत्रालय (MSME)",
-  "lastVerifiedDate": "2026-12-25",
-  "keywords": [
-    "sme growth fund",
-    "msme",
-    "विकास कोष"
-  ],
-  "governmentLevel": "CENTRAL",
-  "verificationStatus": "VERIFIED",
-  "verificationNote": "Official portal URL verified.",
-  "iconKey": "yojna",
-  "isFeatured": false,
-  "isQuickAccess": false,
-  "isPopular": false,
-  "isRecentlyAdded": true,
-  "addedOrder": 80
-},
-{
-  "id": "pm_kisan_24th_installment",
-  "categoryId": "yojna",
-  "sortOrder": 81,
-  "titleEn": "PM-KISAN (24th Installment & Status)",
-  "titleHi": "पीएम किसान 24वीं किस्त: ₹2000 डीबीटी लाभार्थी स्थिति",
-  "shortSummaryEn": "Check PM-KISAN beneficiary status, e-KYC, and installment details on pmkisan.gov.in.",
-  "shortSummaryHi": "पीएम किसान सम्मान निधि की 24वीं किस्त और लाभार्थी स्थिति देखने के लिए आधिकारिक पोर्टल खोलें।",
-  "officialOverviewEn": "Pradhan Mantri Kisan Samman Nidhi by Department of Agriculture & Farmers Welfare.",
-  "officialOverviewHi": "कृषि एवं किसान कल्याण विभाग की प्रधानमंत्री किसान सम्मान निधि योजना।",
-  "appGuidanceEn": "Ensure e-KYC and land seeding are completed for DBT.",
-  "appGuidanceHi": "डीबीटी भुगतान के लिए ई-केवाईसी और लैंड सीडिंग पूर्ण रखें।",
-  "eligibilityEn": "Eligible farmer families as per PM-KISAN guidelines.",
-  "eligibilityHi": "पीएम-किसान दिशानिर्देशों के अनुसार पात्र किसान परिवार।",
-  "requiredDocumentsEn": [
-    "Registration number",
-    "Registered mobile number for OTP"
-  ],
-  "requiredDocumentsHi": [
-    "पंजीकरण संख्या",
-    "ओटीपी हेतु पंजीकृत मोबाइल नंबर"
-  ],
-  "applicationStepsEn": [
-    "Tap 'Open Official Website' to open https://pmkisan.gov.in/.",
-    "Click 'Know Your Status' to check installment status."
-  ],
-  "applicationStepsHi": [
-    "आधिकारिक पोर्टल https://pmkisan.gov.in/ खोलें।",
-    "किस्त की स्थिति देखने के लिए 'Know Your Status' पर क्लिक करें।"
-  ],
-  "officialUrl": "https://pmkisan.gov.in/",
-  "departmentNameEn": "Department of Agriculture & Farmers Welfare",
-  "departmentNameHi": "कृषि एवं किसान कल्याण विभाग",
-  "lastVerifiedDate": "2026-12-25",
-  "keywords": [
-    "pm kisan",
-    "24th installment",
-    "पीएम किसान"
-  ],
-  "governmentLevel": "CENTRAL",
-  "verificationStatus": "VERIFIED",
-  "verificationNote": "Official portal URL verified.",
-  "iconKey": "yojna",
-  "isFeatured": true,
-  "isQuickAccess": true,
-  "isPopular": true,
-  "isRecentlyAdded": true,
-  "addedOrder": 81
-},
-{
-  "id": "sukanya_samriddhi_yojana",
-  "categoryId": "yojna",
-  "sortOrder": 82,
-  "titleEn": "Sukanya Samriddhi Yojana (SSY)",
-  "titleHi": "सुकन्या समृद्धि योजना: 8.2% ब्याज दर, खाता नियम व टैक्स छूट लाभ",
-  "shortSummaryEn": "Official India Post portal for Sukanya Samriddhi Yojana account rules and interest rates.",
-  "shortSummaryHi": "सुकन्या समृद्धि योजना के नियम, ब्याज दर और खाता जानकारी के लिए इंडिया पोस्ट पोर्टल खोलें।",
-  "officialOverviewEn": "Small savings scheme for the girl child under Beti Bachao Beti Padhao campaign.",
-  "officialOverviewHi": "बेटी बचाओ बेटी पढ़ाओ अभियान के अंतर्गत बालिकाओं के लिए लघु बचत योजना।",
-  "appGuidanceEn": "Accounts can be opened at post offices or authorised banks.",
-  "appGuidanceHi": "खाता डाकघर या अधिकृत बैंकों में खोला जा सकता है।",
-  "eligibilityEn": "Girl child below 10 years of age.",
-  "eligibilityHi": "10 वर्ष से कम आयु की बालिका।",
-  "requiredDocumentsEn": [
-    "Birth certificate of girl child",
-    "Parent/Guardian KYC documents"
-  ],
-  "requiredDocumentsHi": [
-    "बालिका का जन्म प्रमाण-पत्र",
-    "माता-पिता/अभिभावक के केवाईसी दस्तावेज"
-  ],
-  "applicationStepsEn": [
-    "Tap 'Open Official Website' to open https://www.indiapost.gov.in/.",
-    "Review SSY rules, interest rate, and nearest post office details."
-  ],
-  "applicationStepsHi": [
-    "आधिकारिक पोर्टल https://www.indiapost.gov.in/ खोलें।",
-    "योजना के नियम, ब्याज दर और निकटतम डाकघर की जानकारी देखें।"
-  ],
-  "officialUrl": "https://www.indiapost.gov.in/",
-  "departmentNameEn": "Department of Posts / Ministry of Finance",
-  "departmentNameHi": "डाक विभाग / वित्त मंत्रालय",
-  "lastVerifiedDate": "2026-12-25",
-  "keywords": [
-    "sukanya samriddhi",
-    "ssy",
-    "सुकन्या समृद्धि"
-  ],
-  "governmentLevel": "CENTRAL",
-  "verificationStatus": "VERIFIED",
-  "verificationNote": "Official portal URL verified.",
-  "iconKey": "yojna",
-  "isFeatured": false,
-  "isQuickAccess": false,
-  "isPopular": true,
-  "isRecentlyAdded": true,
-  "addedOrder": 82
-},
-{
-  "id": "beti_bachao_beti_padhao",
-  "categoryId": "yojna",
-  "sortOrder": 83,
-  "titleEn": "Beti Bachao Beti Padhao (BBBP)",
-  "titleHi": "बेटी बचाओ बेटी पढ़ाओ योजना: बालिकाओं की उच्च शिक्षा व छात्रवृत्ति विवरण",
-  "shortSummaryEn": "Official Ministry of Women & Child Development portal for BBBP scheme details.",
-  "shortSummaryHi": "बेटी बचाओ बेटी पढ़ाओ योजना की आधिकारिक जानकारी के लिए महिला एवं बाल विकास मंत्रालय का पोर्टल खोलें।",
-  "officialOverviewEn": "Flagship initiative by the Ministry of Women and Child Development to promote survival, protection, and education of the girl child.",
-  "officialOverviewHi": "महिला एवं बाल विकास मंत्रालय द्वारा बालिकाओं के संरक्षण एवं शिक्षा हेतु संचालित प्रमुख अभियान।",
-  "appGuidanceEn": "Refer to official guidelines for state-level scholarship components.",
-  "appGuidanceHi": "राज्य-स्तरीय छात्रवृत्ति विवरण हेतु आधिकारिक दिशानिर्देश देखें।",
-  "eligibilityEn": "Girl children and families as per scheme guidelines.",
-  "eligibilityHi": "योजना दिशानिर्देशों के अनुसार बालिकाएं और परिवार।",
-  "requiredDocumentsEn": [
-    "Birth certificate and school/educational documents where applicable"
-  ],
-  "requiredDocumentsHi": [
-    "जन्म प्रमाण-पत्र एवं शिक्षा संबंधी दस्तावेज (जहां लागू हो)"
-  ],
-  "applicationStepsEn": [
-    "Tap 'Open Official Website' to open https://wcd.nic.in/.",
-    "Navigate to Schemes section for BBBP guidelines."
-  ],
-  "applicationStepsHi": [
-    "आधिकारिक पोर्टल https://wcd.nic.in/ खोलें।",
-    "योजनाएं (Schemes) अनुभाग में बेटी बचाओ बेटी पढ़ाओ विवरण देखें।"
-  ],
-  "officialUrl": "https://wcd.nic.in/",
-  "departmentNameEn": "Ministry of Women and Child Development",
-  "departmentNameHi": "महिला एवं बाल विकास मंत्रालय",
-  "lastVerifiedDate": "2026-12-25",
-  "keywords": [
-    "bbbp",
-    "beti bachao",
-    "बेटी बचाओ"
-  ],
-  "governmentLevel": "CENTRAL_STATE",
-  "verificationStatus": "VERIFIED",
-  "verificationNote": "Official portal URL verified.",
-  "iconKey": "yojna",
-  "isFeatured": false,
-  "isQuickAccess": false,
-  "isPopular": false,
-  "isRecentlyAdded": true,
-  "addedOrder": 83
-},
-{
-  "id": "balika_samriddhi_yojana",
-  "categoryId": "yojna",
-  "sortOrder": 84,
-  "titleEn": "Balika Samriddhi Yojana",
-  "titleHi": "बालिका समृद्धि योजना: जन्म व शिक्षा प्रोत्साहन अनुदान राशि",
-  "shortSummaryEn": "Official portal information for Balika Samriddhi Yojana birth and education incentives.",
-  "shortSummaryHi": "बालिका समृद्धि योजना के तहत जन्म और शिक्षा प्रोत्साहन अनुदान की जानकारी के लिए आधिकारिक पोर्टल खोलें।",
-  "officialOverviewEn": "Welfare scheme aimed at improving the status of girl children born in BPL families through birth and scholarship incentives.",
-  "officialOverviewHi": "बीपीएल परिवारों में जन्म लेने वाली बालिकाओं के उत्थान और शिक्षा प्रोत्साहन हेतु कल्याणकारी योजना।",
-  "appGuidanceEn": "Implementation details vary by state/local body.",
-  "appGuidanceHi": "लागू प्रक्रिया राज्य/स्थानीय निकाय के अनुसार भिन्न हो सकती है।",
-  "eligibilityEn": "Girl children from BPL families as per scheme rules.",
-  "eligibilityHi": "योजना नियमों के अनुसार बीपीएल परिवारों की बालिकाएं।",
-  "requiredDocumentsEn": [
-    "Birth certificate",
-    "BPL/Income proof",
-    "Bank details"
-  ],
-  "requiredDocumentsHi": [
-    "जन्म प्रमाण-पत्र",
-    "बीपीएल/आय प्रमाण",
-    "बैंक विवरण"
-  ],
-  "applicationStepsEn": [
-    "Tap 'Open Official Website' to open https://wcd.nic.in/.",
-    "Review scheme information and contact local Anganwadi/WCD office."
-  ],
-  "applicationStepsHi": [
-    "आधिकारिक पोर्टल https://wcd.nic.in/ खोलें।",
-    "योजना की जानकारी देखें और स्थानीय आंगनवाड़ी/महिला एवं बाल विकास कार्यालय से संपर्क करें।"
-  ],
-  "officialUrl": "https://wcd.nic.in/",
-  "departmentNameEn": "Ministry of Women and Child Development",
-  "departmentNameHi": "महिला एवं बाल विकास मंत्रालय",
-  "lastVerifiedDate": "2026-12-25",
-  "keywords": [
-    "balika samriddhi",
-    "बालिका समृद्धि"
-  ],
-  "governmentLevel": "CENTRAL_STATE",
-  "verificationStatus": "VERIFIED",
-  "verificationNote": "Official ministry portal URL verified.",
-  "iconKey": "yojna",
-  "isFeatured": false,
-  "isQuickAccess": false,
-  "isPopular": false,
-  "isRecentlyAdded": true,
-  "addedOrder": 84
-},
-{
-  "id": "mukhyamantri_kanya_sumangala",
-  "categoryId": "yojna",
-  "sortOrder": 85,
-  "titleEn": "Mukhyamantri Kanya Sumangala Yojana (UP)",
-  "titleHi": "मुख्यमंत्री कन्या सुमंगला योजना: बेटियों को ₹25,000 की आर्थिक सहायता",
-  "shortSummaryEn": "Official UP portal for Mukhyamantri Kanya Sumangala Yojana applications and status.",
-  "shortSummaryHi": "उत्तर प्रदेश की बेटियों को ₹25,000 तक की आर्थिक सहायता हेतु आधिकारिक पोर्टल खोलें।",
-  "officialOverviewEn": "Department of Women Welfare, Government of Uttar Pradesh. Financial assistance provided in six stages up to ₹25,000.",
-  "officialOverviewHi": "महिला कल्याण विभाग, उत्तर प्रदेश सरकार। छह चरणों में ₹25,000 तक की आर्थिक सहायता।",
-  "appGuidanceEn": "State-specific scheme for Uttar Pradesh.",
-  "appGuidanceHi": "यह उत्तर प्रदेश राज्य की योजना है।",
-  "eligibilityEn": "UP resident families with annual income up to ₹3 lakh (max 2 girl children).",
-  "eligibilityHi": "उत्तर प्रदेश के निवासी परिवार जिनकी वार्षिक आय ₹3 लाख तक हो (अधिकतम 2 बेटियां)।",
-  "requiredDocumentsEn": [
-    "Birth certificate",
-    "Income certificate",
-    "Residence proof",
-    "Bank passbook"
-  ],
-  "requiredDocumentsHi": [
-    "जन्म प्रमाण-पत्र",
-    "आय प्रमाण-पत्र",
-    "निवास प्रमाण-पत्र",
-    "बैंक पासबुक"
-  ],
-  "applicationStepsEn": [
-    "Tap 'Open Official Website' to open https://mksy.up.gov.in/.",
-    "Register, fill the six-stage application form, and upload documents."
-  ],
-  "applicationStepsHi": [
-    "आधिकारिक पोर्टल https://mksy.up.gov.in/ खोलें।",
-    "पंजीकरण करें, आवेदन फॉर्म भरें और आवश्यक दस्तावेज अपलोड करें।"
-  ],
-  "officialUrl": "https://mksy.up.gov.in/",
-  "departmentNameEn": "Department of Women Welfare, Government of Uttar Pradesh",
-  "departmentNameHi": "महिला कल्याण विभाग, उत्तर प्रदेश सरकार",
-  "lastVerifiedDate": "2026-12-25",
-  "keywords": [
-    "kanya sumangala",
-    "mksy",
-    "कन्या सुमंगला"
-  ],
-  "governmentLevel": "STATE",
-  "verificationStatus": "VERIFIED",
-  "verificationNote": "Official portal URL verified.",
-  "iconKey": "yojna",
-  "isFeatured": false,
-  "isQuickAccess": false,
-  "isPopular": true,
-  "isRecentlyAdded": true,
-  "addedOrder": 85
-},
-{
-  "id": "subhadra_yojana_odisha",
-  "categoryId": "yojna",
-  "sortOrder": 86,
-  "titleEn": "Subhadra Yojana (Odisha)",
-  "titleHi": "सुभद्रा योजना: महिलाओं को ₹50,000 की सहायता, पात्रता व लाभार्थी सूची",
-  "shortSummaryEn": "Official Government of Odisha portal for Subhadra Yojana status and beneficiary list.",
-  "shortSummaryHi": "सुभद्रा योजना की पात्रता, आवेदन स्थिति और लाभार्थी सूची के लिए आधिकारिक पोर्टल खोलें।",
-  "officialOverviewEn": "Subhadra Yojana by Government of Odisha providing ₹10,000/year (₹5,000 twice a year) to eligible women.",
-  "officialOverviewHi": "ओडिशा सरकार की सुभद्रा योजना जिसके तहत पात्र महिलाओं को प्रतिवर्ष ₹10,000 की सहायता दी जाती है।",
-  "appGuidanceEn": "State-specific scheme for Odisha. Official helpline: 14678.",
-  "appGuidanceHi": "यह ओडिशा राज्य की योजना है। आधिकारिक हेल्पलाइन: 14678।",
-  "eligibilityEn": "Women residents of Odisha aged 21 to 59 meeting income and exclusion criteria.",
-  "eligibilityHi": "ओडिशा की 21 से 59 वर्ष की पात्र निवासी महिलाएं।",
-  "requiredDocumentsEn": [
-    "Ration card/income proof",
-    "Single-holder DBT-enabled bank account"
-  ],
-  "requiredDocumentsHi": [
-    "राशन कार्ड/आय प्रमाण",
-    "एकल डीबीटी-सक्रिय बैंक खाता"
-  ],
-  "applicationStepsEn": [
-    "Tap 'Open Official Website' to open https://subhadra.odisha.gov.in/.",
-    "Check beneficiary list or application status using OTP login."
-  ],
-  "applicationStepsHi": [
-    "आधिकारिक पोर्टल https://subhadra.odisha.gov.in/ खोलें।",
-    "ओटीपी लॉगिन के माध्यम से लाभार्थी सूची या आवेदन स्थिति देखें।"
-  ],
-  "officialUrl": "https://subhadra.odisha.gov.in/",
-  "departmentNameEn": "Government of Odisha",
-  "departmentNameHi": "ओडिशा सरकार",
-  "lastVerifiedDate": "2026-12-25",
-  "keywords": [
-    "subhadra yojana",
-    "odisha",
-    "सुभद्रा योजना"
-  ],
-  "governmentLevel": "STATE",
-  "verificationStatus": "VERIFIED",
-  "verificationNote": "Official portal URL verified.",
-  "iconKey": "yojna",
-  "isFeatured": true,
-  "isQuickAccess": false,
-  "isPopular": true,
-  "isRecentlyAdded": true,
-  "addedOrder": 86
-},
-{
-  "id": "majhi_ladki_bahin_yojana",
-  "categoryId": "yojna",
-  "sortOrder": 87,
-  "titleEn": "Mukhyamantri Majhi Ladki Bahin Yojana",
-  "titleHi": "मुख्यमंत्री माझी लाडकी बहीण योजना: महिलाओं को ₹1500 मासिक सहायता",
-  "shortSummaryEn": "Official Government of Maharashtra portal for Majhi Ladki Bahin Yojana.",
-  "shortSummaryHi": "महाराष्ट्र की महिलाओं को ₹1500 मासिक सहायता हेतु आधिकारिक पोर्टल खोलें।",
-  "officialOverviewEn": "Mukhyamantri Majhi Ladki Bahin Yojana by Government of Maharashtra for women aged 21 to 65.",
-  "officialOverviewHi": "महाराष्ट्र सरकार की 21 से 65 वर्ष की पात्र महिलाओं के लिए आर्थिक सहायता योजना।",
-  "appGuidanceEn": "State-specific scheme for Maharashtra. Helpline: 181.",
-  "appGuidanceHi": "यह महाराष्ट्र राज्य की योजना है। हेल्पलाइन: 181।",
-  "eligibilityEn": "Eligible women residents of Maharashtra aged 21 to 65.",
-  "eligibilityHi": "महाराष्ट्र की 21 से 65 वर्ष की पात्र निवासी महिलाएं।",
-  "requiredDocumentsEn": [
-    "Domicile certificate",
-    "Income certificate",
-    "Bank account details"
-  ],
-  "requiredDocumentsHi": [
-    "निवास प्रमाण-पत्र",
-    "आय प्रमाण-पत्र",
-    "बैंक खाता विवरण"
-  ],
-  "applicationStepsEn": [
-    "Tap 'Open Official Website' to open https://ladakibahin.maharashtra.gov.in/.",
-    "Log in with mobile number and check application status."
-  ],
-  "applicationStepsHi": [
-    "आधिकारिक पोर्टल https://ladakibahin.maharashtra.gov.in/ खोलें।",
-    "मोबाइल नंबर से लॉगिन करें और आवेदन स्थिति देखें।"
-  ],
-  "officialUrl": "https://ladakibahin.maharashtra.gov.in/",
-  "departmentNameEn": "Government of Maharashtra",
-  "departmentNameHi": "महाराष्ट्र सरकार",
-  "lastVerifiedDate": "2026-12-25",
-  "keywords": [
-    "ladki bahin",
-    "maharashtra",
-    "माझी लाडकी बहीण"
-  ],
-  "governmentLevel": "STATE",
-  "verificationStatus": "VERIFIED",
-  "verificationNote": "Official portal URL verified.",
-  "iconKey": "yojna",
-  "isFeatured": true,
-  "isQuickAccess": true,
-  "isPopular": true,
-  "isRecentlyAdded": true,
-  "addedOrder": 87
-},
-{
-  "id": "pm_ujjwala_yojana_2",
-  "categoryId": "yojna",
-  "sortOrder": 88,
-  "titleEn": "Pradhan Mantri Ujjwala Yojana 2.0 (PMUY)",
-  "titleHi": "प्रधानमंत्री उज्ज्वला योजना 2.0: फ्री गैस कनेक्शन व ₹300 सब्सिडी",
-  "shortSummaryEn": "Official PMUY portal for free LPG gas connections and subsidy information.",
-  "shortSummaryHi": "फ्री गैस कनेक्शन और सब्सिडी जानकारी के लिए प्रधानमंत्री उज्ज्वला योजना 2.0 का आधिकारिक पोर्टल खोलें।",
-  "officialOverviewEn": "Ministry of Petroleum & Natural Gas scheme providing deposit-free LPG connections to women from eligible households.",
-  "officialOverviewHi": "पेट्रोलियम एवं प्राकृतिक गैस मंत्रालय की पात्र परिवारों की महिलाओं को निःशुल्क एलपीजी कनेक्शन देने वाली योजना।",
-  "appGuidanceEn": "Apply online or through your nearest LPG distributor.",
-  "appGuidanceHi": "ऑनलाइन या निकटतम एलपीजी वितरक के माध्यम से आवेदन करें।",
-  "eligibilityEn": "Adult woman from eligible poor households without an existing LPG connection.",
-  "eligibilityHi": "पात्र गरीब परिवार की वयस्क महिला जिसके घर में पहले से एलपीजी कनेक्शन न हो।",
-  "requiredDocumentsEn": [
-    "Ration card / family composition proof",
-    "Bank account details",
-    "KYC documents"
-  ],
-  "requiredDocumentsHi": [
-    "राशन कार्ड / परिवार विवरण प्रमाण",
-    "बैंक खाता विवरण",
-    "केवाईसी दस्तावेज"
-  ],
-  "applicationStepsEn": [
-    "Tap 'Open Official Website' to open https://www.pmuy.gov.in/.",
-    "Click 'Apply for New Ujjwala 2.0 Connection' and select your gas provider."
-  ],
-  "applicationStepsHi": [
-    "आधिकारिक पोर्टल https://www.pmuy.gov.in/ खोलें।",
-    "'Apply for New Ujjwala 2.0 Connection' चुनें और अपनी गैस कंपनी चुनें।"
-  ],
-  "officialUrl": "https://www.pmuy.gov.in/",
-  "departmentNameEn": "Ministry of Petroleum & Natural Gas",
-  "departmentNameHi": "पेट्रोलियम एवं प्राकृतिक गैस मंत्रालय",
-  "lastVerifiedDate": "2026-12-25",
-  "keywords": [
-    "ujjwala 2.0",
-    "pmuy",
-    "उज्ज्वला योजना"
-  ],
-  "governmentLevel": "CENTRAL",
-  "verificationStatus": "VERIFIED",
-  "verificationNote": "Official portal URL verified.",
-  "iconKey": "yojna",
-  "isFeatured": true,
-  "isQuickAccess": false,
-  "isPopular": true,
-  "isRecentlyAdded": true,
-  "addedOrder": 88
-},
-{
-  "id": "lakhpati_didi_yojana",
-  "categoryId": "yojna",
-  "sortOrder": 89,
-  "titleEn": "Lakhpati Didi Yojana",
-  "titleHi": "लखपति दीदी योजना: महिलाओं को ₹5 लाख तक ब्याज-मुक्त ऋण सहायता",
-  "shortSummaryEn": "Official Lakhpati Didi Initiative details under DAY-NRLM on the National Career Service portal.",
-  "shortSummaryHi": "DAY-NRLM के अंतर्गत लखपति दीदी पहल की आधिकारिक जानकारी देखें।",
-  "officialOverviewEn": "Ministry of Rural Development initiative empowering women SHG members to build sustainable household incomes of at least ₹1 lakh/year.",
-  "officialOverviewHi": "ग्रामीण विकास मंत्रालय की पहल जो स्वयं सहायता समूह (SHG) की महिलाओं को स्थायी आजीविका और उद्यम सहायता प्रदान करती है।",
-  "appGuidanceEn": "Women are identified through DAY-NRLM Self-Help Groups; contact your local SHG/VO.",
-  "appGuidanceHi": "चयन DAY-NRLM स्वयं सहायता समूहों के माध्यम से होता है; अपने स्थानीय SHG से संपर्क करें।",
-  "eligibilityEn": "Active woman member of a DAY-NRLM Self-Help Group (SHG).",
-  "eligibilityHi": "DAY-NRLM स्वयं सहायता समूह (SHG) की सक्रिय महिला सदस्य।",
-  "requiredDocumentsEn": [
-    "SHG membership details",
-    "Address proof",
-    "Livelihood plan"
-  ],
-  "requiredDocumentsHi": [
-    "SHG सदस्यता विवरण",
-    "निवास प्रमाण",
-    "आजीविका योजना"
-  ],
-  "applicationStepsEn": [
-    "Tap 'Open Official Website' to open https://ncs.gov.in/lakhpatiDidiInitiative.",
-    "Review eligibility and connect with your local SHG or Village Organisation."
-  ],
-  "applicationStepsHi": [
-    "आधिकारिक पोर्टल https://ncs.gov.in/lakhpatiDidiInitiative खोलें।",
-    "पात्रता देखें और अपने स्थानीय SHG या ग्राम संगठन से जुड़ें।"
-  ],
-  "officialUrl": "https://ncs.gov.in/lakhpatiDidiInitiative",
-  "departmentNameEn": "Ministry of Rural Development (DAY-NRLM)",
-  "departmentNameHi": "ग्रामीण विकास मंत्रालय (DAY-NRLM)",
-  "lastVerifiedDate": "2026-12-25",
-  "keywords": [
-    "lakhpati didi",
-    "shg",
-    "लखपति दीदी"
-  ],
-  "governmentLevel": "CENTRAL_STATE",
-  "verificationStatus": "VERIFIED",
-  "verificationNote": "Official government initiative page verified.",
-  "iconKey": "yojna",
-  "isFeatured": true,
-  "isQuickAccess": false,
-  "isPopular": true,
-  "isRecentlyAdded": true,
-  "addedOrder": 89
-}
+      "id": "pm_awas_yojana_2",
+      "categoryId": "yojna",
+      "sortOrder": 76,
+      "titleEn": "PM Awas Yojana 2.0 (PMAY-U 2.0)",
+      "titleHi": "पीएम आवास योजना 2.0: 3 करोड़ नए पक्के मकान, ऑनलाइन आवेदन व पात्रता",
+      "shortSummaryEn": "Official PMAY-U 2.0 portal for housing applications, eligibility check, and beneficiary status.",
+      "shortSummaryHi": "पीएम आवास योजना 2.0 के अंतर्गत ऑनलाइन आवेदन, पात्रता जांच और नई लाभार्थी सूची के लिए आधिकारिक पोर्टल खोलें।",
+      "officialOverviewEn": "Pradhan Mantri Awas Yojana Urban 2.0. Official department/portal: Ministry of Housing and Urban Affairs (MoHUA). Covers EWS, LIG, and MIG families.",
+      "officialOverviewHi": "प्रधानमंत्री आवास योजना (शहरी) 2.0। संबंधित विभाग: आवासन और शहरी कार्य मंत्रालय (MoHUA)।",
+      "appGuidanceEn": "Verify the page title and domain before entering personal information.",
+      "appGuidanceHi": "व्यक्तिगत जानकारी देने से पहले पेज, विभाग और आधिकारिक डोमेन की पुष्टि करें।",
+      "eligibilityEn": "EWS/LIG/MIG households without a pucca house meeting current PMAY-U 2.0 guidelines.",
+      "eligibilityHi": "वर्तमान पीएमएवाई-यू 2.0 दिशानिर्देशों के अनुसार पात्र EWS/LIG/MIG परिवार।",
+      "requiredDocumentsEn": [
+        "Income proof and identity details",
+        "Registered mobile number for OTP",
+        "Supporting documents as specified by the portal"
+      ],
+      "requiredDocumentsHi": [
+        "आय प्रमाण एवं पहचान विवरण",
+        "ओटीपी हेतु पंजीकृत मोबाइल नंबर",
+        "पोर्टल पर बताए गए अन्य सहायक दस्तावेज"
+      ],
+      "applicationStepsEn": [
+        "Tap 'Open Official Website' to open https://pmaymis.gov.in/.",
+        "Read instructions, check eligibility, and complete the application on the official portal.",
+        "Save the acknowledgement number for future tracking."
+      ],
+      "applicationStepsHi": [
+        "आधिकारिक पोर्टल https://pmaymis.gov.in/ खोलें।",
+        "निर्देश पढ़ें, पात्रता जांचें और आवेदन प्रक्रिया पूरी करें।",
+        "भविष्य की स्थिति जांचने के लिए आवेदन संख्या सुरक्षित रखें।"
+      ],
+      "officialUrl": "https://pmaymis.gov.in/",
+      "departmentNameEn": "Ministry of Housing and Urban Affairs (MoHUA)",
+      "departmentNameHi": "आवासन और शहरी कार्य मंत्रालय (MoHUA)",
+      "lastVerifiedDate": "2026-12-25",
+      "keywords": [
+        "pmay 2.0",
+        "pm awas yojana",
+        "आवास योजना"
+      ],
+      "governmentLevel": "CENTRAL_STATE",
+      "verificationStatus": "VERIFIED",
+      "verificationNote": "Official portal URL verified.",
+      "iconKey": "yojna",
+      "isFeatured": true,
+      "isQuickAccess": true,
+      "isPopular": true,
+      "isRecentlyAdded": true,
+      "addedOrder": 76
+    },
+    {
+      "id": "ladli_behna_yojana_2026",
+      "categoryId": "yojna",
+      "sortOrder": 77,
+      "titleEn": "Ladli Behna Yojana (29th Installment)",
+      "titleHi": "लाड़ली बहना योजना: 29वीं किस्त 1250 रुपये, डीबीटी स्टेटस व नई सूची",
+      "shortSummaryEn": "Official Madhya Pradesh Ladli Behna Yojana portal for DBT status, final list, and guidelines.",
+      "shortSummaryHi": "लाड़ली बहना योजना की 29वीं किस्त (₹1250), डीबीटी स्टेटस और अंतिम सूची देखने के लिए आधिकारिक पोर्टल खोलें।",
+      "officialOverviewEn": "Mukhyamantri Ladli Behna Yojana, Government of Madhya Pradesh. Monthly financial assistance transferred via DBT.",
+      "officialOverviewHi": "मुख्यमंत्री लाड़ली बहना योजना, मध्य प्रदेश सरकार। पात्र महिलाओं को मासिक आर्थिक सहायता।",
+      "appGuidanceEn": "State-specific scheme for Madhya Pradesh.",
+      "appGuidanceHi": "यह मध्य प्रदेश राज्य की योजना है।",
+      "eligibilityEn": "Eligible women residents of Madhya Pradesh as per scheme guidelines.",
+      "eligibilityHi": "योजना दिशानिर्देशों के अनुसार मध्य प्रदेश की पात्र निवासी महिलाएं।",
+      "requiredDocumentsEn": [
+        "Samagra Family/Member ID",
+        "Bank account with DBT enabled",
+        "Mobile number"
+      ],
+      "requiredDocumentsHi": [
+        "समग्र परिवार/सदस्य आईडी",
+        "डीबीटी सक्रिय बैंक खाता",
+        "मोबाइल नंबर"
+      ],
+      "applicationStepsEn": [
+        "Tap 'Open Official Website' to open https://cmladlibahna.mp.gov.in/.",
+        "Check final list, payment status, or official announcements on the portal."
+      ],
+      "applicationStepsHi": [
+        "आधिकारिक पोर्टल https://cmladlibahna.mp.gov.in/ खोलें।",
+        "पोर्टल पर अंतिम सूची, भुगतान स्थिति या आधिकारिक घोषणाएं देखें।"
+      ],
+      "officialUrl": "https://cmladlibahna.mp.gov.in/",
+      "departmentNameEn": "Government of Madhya Pradesh",
+      "departmentNameHi": "मध्य प्रदेश सरकार",
+      "lastVerifiedDate": "2026-12-25",
+      "keywords": [
+        "ladli behna",
+        "29th kist",
+        "लाड़ली बहना"
+      ],
+      "governmentLevel": "STATE",
+      "verificationStatus": "VERIFIED",
+      "verificationNote": "Official portal URL verified.",
+      "iconKey": "yojna",
+      "isFeatured": true,
+      "isQuickAccess": false,
+      "isPopular": true,
+      "isRecentlyAdded": true,
+      "addedOrder": 77
+    },
+    {
+      "id": "pm_surya_ghar_muft_bijli",
+      "categoryId": "yojna",
+      "sortOrder": 78,
+      "titleEn": "PM Surya Ghar Muft Bijli Yojana",
+      "titleHi": "पीएम सूर्य घर मुफ्त बिजली योजना: 300 यूनिट फ्री बिजली व ₹78,000 सब्सिडी",
+      "shortSummaryEn": "National Portal for Rooftop Solar under PM Surya Ghar Muft Bijli Yojana.",
+      "shortSummaryHi": "300 यूनिट मुफ्त बिजली और ₹78,000 तक की सब्सिडी के लिए आधिकारिक रूफटॉप सोलर पोर्टल खोलें।",
+      "officialOverviewEn": "PM Surya Ghar Muft Bijli Yojana by Ministry of New and Renewable Energy (MNRE). Provides subsidy up to ₹78,000 for residential rooftop solar.",
+      "officialOverviewHi": "नवीन और नवीकरणीय ऊर्जा मंत्रालय (MNRE) की पीएम सूर्य घर मुफ्त बिजली योजना।",
+      "appGuidanceEn": "Verify your DISCOM and consumer number before submitting.",
+      "appGuidanceHi": "आवेदन से पहले अपनी डिस्कॉम और उपभोक्ता संख्या की पुष्टि करें।",
+      "eligibilityEn": "Residential households with a valid electricity connection as per MNRE guidelines.",
+      "eligibilityHi": "एमएनआरई दिशानिर्देशों के अनुसार वैध बिजली कनेक्शन वाले आवासीय परिवार।",
+      "requiredDocumentsEn": [
+        "Electricity bill/consumer number",
+        "Mobile number & Email for OTP",
+        "Bank details for subsidy"
+      ],
+      "requiredDocumentsHi": [
+        "बिजली बिल/उपभोक्ता संख्या",
+        "ओटीपी हेतु मोबाइल नंबर व ईमेल",
+        "सब्सिडी हेतु बैंक विवरण"
+      ],
+      "applicationStepsEn": [
+        "Tap 'Open Official Website' to open https://pmsuryaghar.gov.in/.",
+        "Select Consumer Login, verify mobile via OTP, and apply for Rooftop Solar."
+      ],
+      "applicationStepsHi": [
+        "आधिकारिक पोर्टल https://pmsuryaghar.gov.in/ खोलें।",
+        "कंज्यूमर लॉगिन चुनें, ओटीपी से सत्यापन करें और रूफटॉप सोलर के लिए आवेदन करें।"
+      ],
+      "officialUrl": "https://pmsuryaghar.gov.in/",
+      "departmentNameEn": "Ministry of New and Renewable Energy (MNRE)",
+      "departmentNameHi": "नवीन और नवीकरणीय ऊर्जा मंत्रालय (MNRE)",
+      "lastVerifiedDate": "2026-12-25",
+      "keywords": [
+        "pm surya ghar",
+        "rooftop solar",
+        "मुफ्त बिजली"
+      ],
+      "governmentLevel": "CENTRAL",
+      "verificationStatus": "VERIFIED",
+      "verificationNote": "Official portal URL verified.",
+      "iconKey": "yojna",
+      "isFeatured": true,
+      "isQuickAccess": true,
+      "isPopular": true,
+      "isRecentlyAdded": true,
+      "addedOrder": 78
+    },
+    {
+      "id": "pm_bhavya_yojana",
+      "categoryId": "yojna",
+      "sortOrder": 79,
+      "titleEn": "PM BHAVYA Yojana (Bharat Audyogik Vikas Yojana)",
+      "titleHi": "पीएम भव्य योजना: 100 नए स्मार्ट औद्योगिक पार्क योजना",
+      "shortSummaryEn": "DPIIT official portal page for Bharat Audyogik Vikas Yojana (BHAVYA).",
+      "shortSummaryHi": "भारत औद्योगिक विकास योजना (BHAVYA) के लिए DPIIT का आधिकारिक पोर्टल खोलें।",
+      "officialOverviewEn": "Bharat Audyogik Vikas Yojana (BHAVYA) by DPIIT aims to develop 100 new plug-and-play industrial parks across India.",
+      "officialOverviewHi": "DPIIT की भारत औद्योगिक विकास योजना (BHAVYA) का उद्देश्य देश में 100 नए प्लग-एंड-प्ले औद्योगिक पार्क विकसित करना है।",
+      "appGuidanceEn": "Refer to the latest operational guidelines on the DPIIT portal.",
+      "appGuidanceHi": "नवीनतम दिशानिर्देशों के लिए DPIIT पोर्टल देखें।",
+      "eligibilityEn": "As per DPIIT BHAVYA scheme operational guidelines.",
+      "eligibilityHi": "DPIIT भव्य योजना के परिचालन दिशानिर्देशों के अनुसार।",
+      "requiredDocumentsEn": [
+        "Proposal and entity documents as specified in DPIIT guidelines"
+      ],
+      "requiredDocumentsHi": [
+        "DPIIT दिशानिर्देशों में बताए गए प्रस्ताव व संस्थागत दस्तावेज"
+      ],
+      "applicationStepsEn": [
+        "Tap 'Open Official Website' to open the DPIIT BHAVYA page.",
+        "Review notifications and operational guidelines."
+      ],
+      "applicationStepsHi": [
+        "DPIIT भव्य योजना का आधिकारिक पेज खोलें।",
+        "अधिसूचनाएं और परिचालन दिशानिर्देश पढ़ें।"
+      ],
+      "officialUrl": "https://www.dpiit.gov.in/offerings/schemes-and-services/details/bharat-audyogik-vikas-yojna-bhavya-zETMwATMtQWa",
+      "departmentNameEn": "Department for Promotion of Industry and Internal Trade (DPIIT)",
+      "departmentNameHi": "उद्योग और आंतरिक व्यापार संवर्धन विभाग (DPIIT)",
+      "lastVerifiedDate": "2026-12-25",
+      "keywords": [
+        "pm bhavya",
+        "industrial park",
+        "भव्य योजना"
+      ],
+      "governmentLevel": "CENTRAL",
+      "verificationStatus": "VERIFIED",
+      "verificationNote": "Official portal URL verified.",
+      "iconKey": "yojna",
+      "isFeatured": false,
+      "isQuickAccess": false,
+      "isPopular": false,
+      "isRecentlyAdded": true,
+      "addedOrder": 79
+    },
+    {
+      "id": "sme_growth_fund_scheme",
+      "categoryId": "yojna",
+      "sortOrder": 80,
+      "titleEn": "SME Growth Fund Scheme",
+      "titleHi": "एसएमई विकास कोष योजना (₹10,000 करोड़)",
+      "shortSummaryEn": "Official Ministry of MSME portal for SME Growth Fund and MSME support schemes.",
+      "shortSummaryHi": "₹10,000 करोड़ के एमएसएमई विकास कोष और योजनाओं की जानकारी के लिए आधिकारिक MSME पोर्टल खोलें।",
+      "officialOverviewEn": "SME Growth Fund (SGF) approved with ₹10,000 crore commitment to provide equity capital to high-potential SMEs.",
+      "officialOverviewHi": "उच्च क्षमता वाले एसएमई को इक्विटी पूंजी प्रदान करने के लिए ₹10,000 करोड़ का एसएमई ग्रोथ फंड।",
+      "appGuidanceEn": "Beware of fake sites; use official gov.in portals.",
+      "appGuidanceHi": "फर्जी वेबसाइटों से बचें; केवल आधिकारिक gov.in पोर्टल का उपयोग करें।",
+      "eligibilityEn": "Eligible MSMEs/SMEs as per current government classification and fund guidelines.",
+      "eligibilityHi": "वर्तमान सरकारी वर्गीकरण और फंड दिशानिर्देशों के अनुसार पात्र MSME/SME।",
+      "requiredDocumentsEn": [
+        "Udyam Registration & business financial records"
+      ],
+      "requiredDocumentsHi": [
+        "उद्यम पंजीकरण एवं व्यवसाय के वित्तीय दस्तावेज"
+      ],
+      "applicationStepsEn": [
+        "Tap 'Open Official Website' to open https://msme.gov.in/.",
+        "Review scheme announcements and official funding details."
+      ],
+      "applicationStepsHi": [
+        "आधिकारिक पोर्टल https://msme.gov.in/ खोलें।",
+        "योजना से जुड़ी घोषणाएं और फंडिंग विवरण देखें।"
+      ],
+      "officialUrl": "https://msme.gov.in/",
+      "departmentNameEn": "Ministry of Micro, Small & Medium Enterprises (MSME)",
+      "departmentNameHi": "सूक्ष्म, लघु और मध्यम उद्यम मंत्रालय (MSME)",
+      "lastVerifiedDate": "2026-12-25",
+      "keywords": [
+        "sme growth fund",
+        "msme",
+        "विकास कोष"
+      ],
+      "governmentLevel": "CENTRAL",
+      "verificationStatus": "VERIFIED",
+      "verificationNote": "Official portal URL verified.",
+      "iconKey": "yojna",
+      "isFeatured": false,
+      "isQuickAccess": false,
+      "isPopular": false,
+      "isRecentlyAdded": true,
+      "addedOrder": 80
+    },
+    {
+      "id": "pm_kisan_24th_installment",
+      "categoryId": "yojna",
+      "sortOrder": 81,
+      "titleEn": "PM-KISAN (24th Installment & Status)",
+      "titleHi": "पीएम किसान 24वीं किस्त: ₹2000 डीबीटी लाभार्थी स्थिति",
+      "shortSummaryEn": "Check PM-KISAN beneficiary status, e-KYC, and installment details on pmkisan.gov.in.",
+      "shortSummaryHi": "पीएम किसान सम्मान निधि की 24वीं किस्त और लाभार्थी स्थिति देखने के लिए आधिकारिक पोर्टल खोलें।",
+      "officialOverviewEn": "Pradhan Mantri Kisan Samman Nidhi by Department of Agriculture & Farmers Welfare.",
+      "officialOverviewHi": "कृषि एवं किसान कल्याण विभाग की प्रधानमंत्री किसान सम्मान निधि योजना।",
+      "appGuidanceEn": "Ensure e-KYC and land seeding are completed for DBT.",
+      "appGuidanceHi": "डीबीटी भुगतान के लिए ई-केवाईसी और लैंड सीडिंग पूर्ण रखें।",
+      "eligibilityEn": "Eligible farmer families as per PM-KISAN guidelines.",
+      "eligibilityHi": "पीएम-किसान दिशानिर्देशों के अनुसार पात्र किसान परिवार।",
+      "requiredDocumentsEn": [
+        "Registration number",
+        "Registered mobile number for OTP"
+      ],
+      "requiredDocumentsHi": [
+        "पंजीकरण संख्या",
+        "ओटीपी हेतु पंजीकृत मोबाइल नंबर"
+      ],
+      "applicationStepsEn": [
+        "Tap 'Open Official Website' to open https://pmkisan.gov.in/.",
+        "Click 'Know Your Status' to check installment status."
+      ],
+      "applicationStepsHi": [
+        "आधिकारिक पोर्टल https://pmkisan.gov.in/ खोलें।",
+        "किस्त की स्थिति देखने के लिए 'Know Your Status' पर क्लिक करें।"
+      ],
+      "officialUrl": "https://pmkisan.gov.in/",
+      "departmentNameEn": "Department of Agriculture & Farmers Welfare",
+      "departmentNameHi": "कृषि एवं किसान कल्याण विभाग",
+      "lastVerifiedDate": "2026-12-25",
+      "keywords": [
+        "pm kisan",
+        "24th installment",
+        "पीएम किसान"
+      ],
+      "governmentLevel": "CENTRAL",
+      "verificationStatus": "VERIFIED",
+      "verificationNote": "Official portal URL verified.",
+      "iconKey": "yojna",
+      "isFeatured": true,
+      "isQuickAccess": true,
+      "isPopular": true,
+      "isRecentlyAdded": true,
+      "addedOrder": 81
+    },
+    {
+      "id": "sukanya_samriddhi_yojana",
+      "categoryId": "yojna",
+      "sortOrder": 82,
+      "titleEn": "Sukanya Samriddhi Yojana (SSY)",
+      "titleHi": "सुकन्या समृद्धि योजना: 8.2% ब्याज दर, खाता नियम व टैक्स छूट लाभ",
+      "shortSummaryEn": "Official India Post portal for Sukanya Samriddhi Yojana account rules and interest rates.",
+      "shortSummaryHi": "सुकन्या समृद्धि योजना के नियम, ब्याज दर और खाता जानकारी के लिए इंडिया पोस्ट पोर्टल खोलें।",
+      "officialOverviewEn": "Small savings scheme for the girl child under Beti Bachao Beti Padhao campaign.",
+      "officialOverviewHi": "बेटी बचाओ बेटी पढ़ाओ अभियान के अंतर्गत बालिकाओं के लिए लघु बचत योजना।",
+      "appGuidanceEn": "Accounts can be opened at post offices or authorised banks.",
+      "appGuidanceHi": "खाता डाकघर या अधिकृत बैंकों में खोला जा सकता है।",
+      "eligibilityEn": "Girl child below 10 years of age.",
+      "eligibilityHi": "10 वर्ष से कम आयु की बालिका।",
+      "requiredDocumentsEn": [
+        "Birth certificate of girl child",
+        "Parent/Guardian KYC documents"
+      ],
+      "requiredDocumentsHi": [
+        "बालिका का जन्म प्रमाण-पत्र",
+        "माता-पिता/अभिभावक के केवाईसी दस्तावेज"
+      ],
+      "applicationStepsEn": [
+        "Tap 'Open Official Website' to open https://www.nsiindia.gov.in/(S(3dtxjzy33ag0dw45y4fobf45))/InternalPage.aspx?Id_Pk=89.",
+        "Review SSY rules, interest rate, and nearest post office details."
+      ],
+      "applicationStepsHi": [
+        "आधिकारिक पोर्टल https://www.nsiindia.gov.in/(S(3dtxjzy33ag0dw45y4fobf45))/InternalPage.aspx?Id_Pk=89 खोलें।",
+        "योजना के नियम, ब्याज दर और निकटतम डाकघर की जानकारी देखें।"
+      ],
+      "officialUrl": "https://www.nsiindia.gov.in/(S(3dtxjzy33ag0dw45y4fobf45))/InternalPage.aspx?Id_Pk=89",
+      "departmentNameEn": "Department of Posts / Ministry of Finance",
+      "departmentNameHi": "डाक विभाग / वित्त मंत्रालय",
+      "lastVerifiedDate": "2026-12-25",
+      "keywords": [
+        "sukanya samriddhi",
+        "ssy",
+        "सुकन्या समृद्धि"
+      ],
+      "governmentLevel": "CENTRAL",
+      "verificationStatus": "VERIFIED",
+      "verificationNote": "Official portal URL verified.",
+      "iconKey": "yojna",
+      "isFeatured": false,
+      "isQuickAccess": false,
+      "isPopular": true,
+      "isRecentlyAdded": true,
+      "addedOrder": 82
+    },
+    {
+      "id": "beti_bachao_beti_padhao",
+      "categoryId": "yojna",
+      "sortOrder": 83,
+      "titleEn": "Beti Bachao Beti Padhao (BBBP)",
+      "titleHi": "बेटी बचाओ बेटी पढ़ाओ योजना: बालिकाओं की उच्च शिक्षा व छात्रवृत्ति विवरण",
+      "shortSummaryEn": "Official Ministry of Women & Child Development portal for BBBP scheme details.",
+      "shortSummaryHi": "बेटी बचाओ बेटी पढ़ाओ योजना की आधिकारिक जानकारी के लिए महिला एवं बाल विकास मंत्रालय का पोर्टल खोलें।",
+      "officialOverviewEn": "Flagship initiative by the Ministry of Women and Child Development to promote survival, protection, and education of the girl child.",
+      "officialOverviewHi": "महिला एवं बाल विकास मंत्रालय द्वारा बालिकाओं के संरक्षण एवं शिक्षा हेतु संचालित प्रमुख अभियान।",
+      "appGuidanceEn": "Refer to official guidelines for state-level scholarship components.",
+      "appGuidanceHi": "राज्य-स्तरीय छात्रवृत्ति विवरण हेतु आधिकारिक दिशानिर्देश देखें।",
+      "eligibilityEn": "Girl children and families as per scheme guidelines.",
+      "eligibilityHi": "योजना दिशानिर्देशों के अनुसार बालिकाएं और परिवार।",
+      "requiredDocumentsEn": [
+        "Birth certificate and school/educational documents where applicable"
+      ],
+      "requiredDocumentsHi": [
+        "जन्म प्रमाण-पत्र एवं शिक्षा संबंधी दस्तावेज (जहां लागू हो)"
+      ],
+      "applicationStepsEn": [
+        "Tap 'Open Official Website' to open https://wcd.gov.in/women/beti-bachao-beti-padhao.",
+        "Navigate to Schemes section for BBBP guidelines."
+      ],
+      "applicationStepsHi": [
+        "आधिकारिक पोर्टल https://wcd.gov.in/women/beti-bachao-beti-padhao खोलें।",
+        "योजनाएं (Schemes) अनुभाग में बेटी बचाओ बेटी पढ़ाओ विवरण देखें।"
+      ],
+      "officialUrl": "https://wcd.gov.in/women/beti-bachao-beti-padhao",
+      "departmentNameEn": "Ministry of Women and Child Development",
+      "departmentNameHi": "महिला एवं बाल विकास मंत्रालय",
+      "lastVerifiedDate": "2026-12-25",
+      "keywords": [
+        "bbbp",
+        "beti bachao",
+        "बेटी बचाओ"
+      ],
+      "governmentLevel": "CENTRAL_STATE",
+      "verificationStatus": "VERIFIED",
+      "verificationNote": "Official portal URL verified.",
+      "iconKey": "yojna",
+      "isFeatured": false,
+      "isQuickAccess": false,
+      "isPopular": false,
+      "isRecentlyAdded": true,
+      "addedOrder": 83
+    },
+    {
+      "id": "balika_samriddhi_yojana",
+      "categoryId": "yojna",
+      "sortOrder": 84,
+      "titleEn": "Balika Samriddhi Yojana",
+      "titleHi": "बालिका समृद्धि योजना: जन्म व शिक्षा प्रोत्साहन अनुदान राशि",
+      "shortSummaryEn": "Official portal information for Balika Samriddhi Yojana birth and education incentives.",
+      "shortSummaryHi": "बालिका समृद्धि योजना के तहत जन्म और शिक्षा प्रोत्साहन अनुदान की जानकारी के लिए आधिकारिक पोर्टल खोलें।",
+      "officialOverviewEn": "Welfare scheme aimed at improving the status of girl children born in BPL families through birth and scholarship incentives.",
+      "officialOverviewHi": "बीपीएल परिवारों में जन्म लेने वाली बालिकाओं के उत्थान और शिक्षा प्रोत्साहन हेतु कल्याणकारी योजना।",
+      "appGuidanceEn": "Implementation details vary by state/local body.",
+      "appGuidanceHi": "लागू प्रक्रिया राज्य/स्थानीय निकाय के अनुसार भिन्न हो सकती है।",
+      "eligibilityEn": "Girl children from BPL families as per scheme rules.",
+      "eligibilityHi": "योजना नियमों के अनुसार बीपीएल परिवारों की बालिकाएं।",
+      "requiredDocumentsEn": [
+        "Birth certificate",
+        "BPL/Income proof",
+        "Bank details"
+      ],
+      "requiredDocumentsHi": [
+        "जन्म प्रमाण-पत्र",
+        "बीपीएल/आय प्रमाण",
+        "बैंक विवरण"
+      ],
+      "applicationStepsEn": [
+        "Tap 'Open Official Website' to open https://wcd.nic.in/.",
+        "Review scheme information and contact local Anganwadi/WCD office."
+      ],
+      "applicationStepsHi": [
+        "आधिकारिक पोर्टल https://wcd.nic.in/ खोलें।",
+        "योजना की जानकारी देखें और स्थानीय आंगनवाड़ी/महिला एवं बाल विकास कार्यालय से संपर्क करें।"
+      ],
+      "officialUrl": "https://wcd.nic.in/",
+      "departmentNameEn": "Ministry of Women and Child Development",
+      "departmentNameHi": "महिला एवं बाल विकास मंत्रालय",
+      "lastVerifiedDate": "2026-12-25",
+      "keywords": [
+        "balika samriddhi",
+        "बालिका समृद्धि"
+      ],
+      "governmentLevel": "CENTRAL_STATE",
+      "verificationStatus": "VERIFIED",
+      "verificationNote": "Official ministry portal URL verified.",
+      "iconKey": "yojna",
+      "isFeatured": false,
+      "isQuickAccess": false,
+      "isPopular": false,
+      "isRecentlyAdded": true,
+      "addedOrder": 84
+    },
+    {
+      "id": "mukhyamantri_kanya_sumangala",
+      "categoryId": "yojna",
+      "sortOrder": 85,
+      "titleEn": "Mukhyamantri Kanya Sumangala Yojana (UP)",
+      "titleHi": "मुख्यमंत्री कन्या सुमंगला योजना: बेटियों को ₹25,000 की आर्थिक सहायता",
+      "shortSummaryEn": "Official UP portal for Mukhyamantri Kanya Sumangala Yojana applications and status.",
+      "shortSummaryHi": "उत्तर प्रदेश की बेटियों को ₹25,000 तक की आर्थिक सहायता हेतु आधिकारिक पोर्टल खोलें।",
+      "officialOverviewEn": "Department of Women Welfare, Government of Uttar Pradesh. Financial assistance provided in six stages up to ₹25,000.",
+      "officialOverviewHi": "महिला कल्याण विभाग, उत्तर प्रदेश सरकार। छह चरणों में ₹25,000 तक की आर्थिक सहायता।",
+      "appGuidanceEn": "State-specific scheme for Uttar Pradesh.",
+      "appGuidanceHi": "यह उत्तर प्रदेश राज्य की योजना है।",
+      "eligibilityEn": "UP resident families with annual income up to ₹3 lakh (max 2 girl children).",
+      "eligibilityHi": "उत्तर प्रदेश के निवासी परिवार जिनकी वार्षिक आय ₹3 लाख तक हो (अधिकतम 2 बेटियां)।",
+      "requiredDocumentsEn": [
+        "Birth certificate",
+        "Income certificate",
+        "Residence proof",
+        "Bank passbook"
+      ],
+      "requiredDocumentsHi": [
+        "जन्म प्रमाण-पत्र",
+        "आय प्रमाण-पत्र",
+        "निवास प्रमाण-पत्र",
+        "बैंक पासबुक"
+      ],
+      "applicationStepsEn": [
+        "Tap 'Open Official Website' to open https://mksy.up.gov.in/.",
+        "Register, fill the six-stage application form, and upload documents."
+      ],
+      "applicationStepsHi": [
+        "आधिकारिक पोर्टल https://mksy.up.gov.in/ खोलें।",
+        "पंजीकरण करें, आवेदन फॉर्म भरें और आवश्यक दस्तावेज अपलोड करें।"
+      ],
+      "officialUrl": "https://mksy.up.gov.in/",
+      "departmentNameEn": "Department of Women Welfare, Government of Uttar Pradesh",
+      "departmentNameHi": "महिला कल्याण विभाग, उत्तर प्रदेश सरकार",
+      "lastVerifiedDate": "2026-12-25",
+      "keywords": [
+        "kanya sumangala",
+        "mksy",
+        "कन्या सुमंगला"
+      ],
+      "governmentLevel": "STATE",
+      "verificationStatus": "VERIFIED",
+      "verificationNote": "Official portal URL verified.",
+      "iconKey": "yojna",
+      "isFeatured": false,
+      "isQuickAccess": false,
+      "isPopular": true,
+      "isRecentlyAdded": true,
+      "addedOrder": 85
+    },
+    {
+      "id": "subhadra_yojana_odisha",
+      "categoryId": "yojna",
+      "sortOrder": 86,
+      "titleEn": "Subhadra Yojana (Odisha)",
+      "titleHi": "सुभद्रा योजना: महिलाओं को ₹50,000 की सहायता, पात्रता व लाभार्थी सूची",
+      "shortSummaryEn": "Official Government of Odisha portal for Subhadra Yojana status and beneficiary list.",
+      "shortSummaryHi": "सुभद्रा योजना की पात्रता, आवेदन स्थिति और लाभार्थी सूची के लिए आधिकारिक पोर्टल खोलें।",
+      "officialOverviewEn": "Subhadra Yojana by Government of Odisha providing ₹10,000/year (₹5,000 twice a year) to eligible women.",
+      "officialOverviewHi": "ओडिशा सरकार की सुभद्रा योजना जिसके तहत पात्र महिलाओं को प्रतिवर्ष ₹10,000 की सहायता दी जाती है।",
+      "appGuidanceEn": "State-specific scheme for Odisha. Official helpline: 14678.",
+      "appGuidanceHi": "यह ओडिशा राज्य की योजना है। आधिकारिक हेल्पलाइन: 14678।",
+      "eligibilityEn": "Women residents of Odisha aged 21 to 59 meeting income and exclusion criteria.",
+      "eligibilityHi": "ओडिशा की 21 से 59 वर्ष की पात्र निवासी महिलाएं।",
+      "requiredDocumentsEn": [
+        "Ration card/income proof",
+        "Single-holder DBT-enabled bank account"
+      ],
+      "requiredDocumentsHi": [
+        "राशन कार्ड/आय प्रमाण",
+        "एकल डीबीटी-सक्रिय बैंक खाता"
+      ],
+      "applicationStepsEn": [
+        "Tap 'Open Official Website' to open https://subhadra.odisha.gov.in/.",
+        "Check beneficiary list or application status using OTP login."
+      ],
+      "applicationStepsHi": [
+        "आधिकारिक पोर्टल https://subhadra.odisha.gov.in/ खोलें।",
+        "ओटीपी लॉगिन के माध्यम से लाभार्थी सूची या आवेदन स्थिति देखें।"
+      ],
+      "officialUrl": "https://subhadra.odisha.gov.in/",
+      "departmentNameEn": "Government of Odisha",
+      "departmentNameHi": "ओडिशा सरकार",
+      "lastVerifiedDate": "2026-12-25",
+      "keywords": [
+        "subhadra yojana",
+        "odisha",
+        "सुभद्रा योजना"
+      ],
+      "governmentLevel": "STATE",
+      "verificationStatus": "VERIFIED",
+      "verificationNote": "Official portal URL verified.",
+      "iconKey": "yojna",
+      "isFeatured": true,
+      "isQuickAccess": false,
+      "isPopular": true,
+      "isRecentlyAdded": true,
+      "addedOrder": 86
+    },
+    {
+      "id": "majhi_ladki_bahin_yojana",
+      "categoryId": "yojna",
+      "sortOrder": 87,
+      "titleEn": "Mukhyamantri Majhi Ladki Bahin Yojana",
+      "titleHi": "मुख्यमंत्री माझी लाडकी बहीण योजना: महिलाओं को ₹1500 मासिक सहायता",
+      "shortSummaryEn": "Official Government of Maharashtra portal for Majhi Ladki Bahin Yojana.",
+      "shortSummaryHi": "महाराष्ट्र की महिलाओं को ₹1500 मासिक सहायता हेतु आधिकारिक पोर्टल खोलें।",
+      "officialOverviewEn": "Mukhyamantri Majhi Ladki Bahin Yojana by Government of Maharashtra for women aged 21 to 65.",
+      "officialOverviewHi": "महाराष्ट्र सरकार की 21 से 65 वर्ष की पात्र महिलाओं के लिए आर्थिक सहायता योजना।",
+      "appGuidanceEn": "State-specific scheme for Maharashtra. Helpline: 181.",
+      "appGuidanceHi": "यह महाराष्ट्र राज्य की योजना है। हेल्पलाइन: 181।",
+      "eligibilityEn": "Eligible women residents of Maharashtra aged 21 to 65.",
+      "eligibilityHi": "महाराष्ट्र की 21 से 65 वर्ष की पात्र निवासी महिलाएं।",
+      "requiredDocumentsEn": [
+        "Domicile certificate",
+        "Income certificate",
+        "Bank account details"
+      ],
+      "requiredDocumentsHi": [
+        "निवास प्रमाण-पत्र",
+        "आय प्रमाण-पत्र",
+        "बैंक खाता विवरण"
+      ],
+      "applicationStepsEn": [
+        "Tap 'Open Official Website' to open https://ladakibahin.maharashtra.gov.in/.",
+        "Log in with mobile number and check application status."
+      ],
+      "applicationStepsHi": [
+        "आधिकारिक पोर्टल https://ladakibahin.maharashtra.gov.in/ खोलें।",
+        "मोबाइल नंबर से लॉगिन करें और आवेदन स्थिति देखें।"
+      ],
+      "officialUrl": "https://ladakibahin.maharashtra.gov.in/",
+      "departmentNameEn": "Government of Maharashtra",
+      "departmentNameHi": "महाराष्ट्र सरकार",
+      "lastVerifiedDate": "2026-12-25",
+      "keywords": [
+        "ladki bahin",
+        "maharashtra",
+        "माझी लाडकी बहीण"
+      ],
+      "governmentLevel": "STATE",
+      "verificationStatus": "VERIFIED",
+      "verificationNote": "Official portal URL verified.",
+      "iconKey": "yojna",
+      "isFeatured": true,
+      "isQuickAccess": true,
+      "isPopular": true,
+      "isRecentlyAdded": true,
+      "addedOrder": 87
+    },
+    {
+      "id": "pm_ujjwala_yojana_2",
+      "categoryId": "yojna",
+      "sortOrder": 88,
+      "titleEn": "Pradhan Mantri Ujjwala Yojana 2.0 (PMUY)",
+      "titleHi": "प्रधानमंत्री उज्ज्वला योजना 2.0: फ्री गैस कनेक्शन व ₹300 सब्सिडी",
+      "shortSummaryEn": "Official PMUY portal for free LPG gas connections and subsidy information.",
+      "shortSummaryHi": "फ्री गैस कनेक्शन और सब्सिडी जानकारी के लिए प्रधानमंत्री उज्ज्वला योजना 2.0 का आधिकारिक पोर्टल खोलें।",
+      "officialOverviewEn": "Ministry of Petroleum & Natural Gas scheme providing deposit-free LPG connections to women from eligible households.",
+      "officialOverviewHi": "पेट्रोलियम एवं प्राकृतिक गैस मंत्रालय की पात्र परिवारों की महिलाओं को निःशुल्क एलपीजी कनेक्शन देने वाली योजना।",
+      "appGuidanceEn": "Apply online or through your nearest LPG distributor.",
+      "appGuidanceHi": "ऑनलाइन या निकटतम एलपीजी वितरक के माध्यम से आवेदन करें।",
+      "eligibilityEn": "Adult woman from eligible poor households without an existing LPG connection.",
+      "eligibilityHi": "पात्र गरीब परिवार की वयस्क महिला जिसके घर में पहले से एलपीजी कनेक्शन न हो।",
+      "requiredDocumentsEn": [
+        "Ration card / family composition proof",
+        "Bank account details",
+        "KYC documents"
+      ],
+      "requiredDocumentsHi": [
+        "राशन कार्ड / परिवार विवरण प्रमाण",
+        "बैंक खाता विवरण",
+        "केवाईसी दस्तावेज"
+      ],
+      "applicationStepsEn": [
+        "Tap 'Open Official Website' to open https://www.pmuy.gov.in/.",
+        "Click 'Apply for New Ujjwala 2.0 Connection' and select your gas provider."
+      ],
+      "applicationStepsHi": [
+        "आधिकारिक पोर्टल https://www.pmuy.gov.in/ खोलें।",
+        "'Apply for New Ujjwala 2.0 Connection' चुनें और अपनी गैस कंपनी चुनें।"
+      ],
+      "officialUrl": "https://www.pmuy.gov.in/",
+      "departmentNameEn": "Ministry of Petroleum & Natural Gas",
+      "departmentNameHi": "पेट्रोलियम एवं प्राकृतिक गैस मंत्रालय",
+      "lastVerifiedDate": "2026-12-25",
+      "keywords": [
+        "ujjwala 2.0",
+        "pmuy",
+        "उज्ज्वला योजना"
+      ],
+      "governmentLevel": "CENTRAL",
+      "verificationStatus": "VERIFIED",
+      "verificationNote": "Official portal URL verified.",
+      "iconKey": "yojna",
+      "isFeatured": true,
+      "isQuickAccess": false,
+      "isPopular": true,
+      "isRecentlyAdded": true,
+      "addedOrder": 88
+    },
+    {
+      "id": "lakhpati_didi_yojana",
+      "categoryId": "yojna",
+      "sortOrder": 89,
+      "titleEn": "Lakhpati Didi Yojana",
+      "titleHi": "लखपति दीदी योजना: महिलाओं को ₹5 लाख तक ब्याज-मुक्त ऋण सहायता",
+      "shortSummaryEn": "Official Lakhpati Didi Initiative details under DAY-NRLM on the National Career Service portal.",
+      "shortSummaryHi": "DAY-NRLM के अंतर्गत लखपति दीदी पहल की आधिकारिक जानकारी देखें।",
+      "officialOverviewEn": "Ministry of Rural Development initiative empowering women SHG members to build sustainable household incomes of at least ₹1 lakh/year.",
+      "officialOverviewHi": "ग्रामीण विकास मंत्रालय की पहल जो स्वयं सहायता समूह (SHG) की महिलाओं को स्थायी आजीविका और उद्यम सहायता प्रदान करती है।",
+      "appGuidanceEn": "Women are identified through DAY-NRLM Self-Help Groups; contact your local SHG/VO.",
+      "appGuidanceHi": "चयन DAY-NRLM स्वयं सहायता समूहों के माध्यम से होता है; अपने स्थानीय SHG से संपर्क करें।",
+      "eligibilityEn": "Active woman member of a DAY-NRLM Self-Help Group (SHG).",
+      "eligibilityHi": "DAY-NRLM स्वयं सहायता समूह (SHG) की सक्रिय महिला सदस्य।",
+      "requiredDocumentsEn": [
+        "SHG membership details",
+        "Address proof",
+        "Livelihood plan"
+      ],
+      "requiredDocumentsHi": [
+        "SHG सदस्यता विवरण",
+        "निवास प्रमाण",
+        "आजीविका योजना"
+      ],
+      "applicationStepsEn": [
+        "Tap 'Open Official Website' to open https://ncs.gov.in/lakhpatiDidiInitiative.",
+        "Review eligibility and connect with your local SHG or Village Organisation."
+      ],
+      "applicationStepsHi": [
+        "आधिकारिक पोर्टल https://ncs.gov.in/lakhpatiDidiInitiative खोलें।",
+        "पात्रता देखें और अपने स्थानीय SHG या ग्राम संगठन से जुड़ें।"
+      ],
+      "officialUrl": "https://ncs.gov.in/lakhpatiDidiInitiative",
+      "departmentNameEn": "Ministry of Rural Development (DAY-NRLM)",
+      "departmentNameHi": "ग्रामीण विकास मंत्रालय (DAY-NRLM)",
+      "lastVerifiedDate": "2026-12-25",
+      "keywords": [
+        "lakhpati didi",
+        "shg",
+        "लखपति दीदी"
+      ],
+      "governmentLevel": "CENTRAL_STATE",
+      "verificationStatus": "VERIFIED",
+      "verificationNote": "Official government initiative page verified.",
+      "iconKey": "yojna",
+      "isFeatured": true,
+      "isQuickAccess": false,
+      "isPopular": true,
+      "isRecentlyAdded": true,
+      "addedOrder": 89
+    }
   ]
 }
